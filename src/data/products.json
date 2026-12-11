@@ -1,0 +1,389 @@
+{
+  "categories": [{ "id": "audio" }, { "id": "wearables" }, { "id": "home" }, { "id": "photo" }, { "id": "accessories" }],
+  "products": [
+    {
+      "id": "wireless-headphones",
+      "name": { "en": "Wireless Headphones", "es": "Auriculares inalámbricos" },
+      "description": {
+        "en": "Over-ear headphones with 30-hour battery life and deep, balanced bass.",
+        "es": "Auriculares over-ear con 30 horas de batería y graves profundos y equilibrados."
+      },
+      "categoryId": "audio",
+      "price": 89.9,
+      "rating": 4.6,
+      "ratingCount": 312,
+      "inStock": true,
+      "featured": true,
+      "image": "wireless-headphones.svg",
+      "imageAlt": { "en": "Black wireless over-ear headphones", "es": "Auriculares inalámbricos negros over-ear" }
+    },
+    {
+      "id": "bluetooth-speaker",
+      "name": { "en": "Portable Bluetooth Speaker", "es": "Altavoz Bluetooth portátil" },
+      "description": {
+        "en": "Waterproof speaker with 12 hours of playtime and a compact, rugged body.",
+        "es": "Altavoz resistente al agua con 12 horas de reproducción y carcasa compacta."
+      },
+      "categoryId": "audio",
+      "price": 49.5,
+      "rating": 4.4,
+      "ratingCount": 208,
+      "inStock": true,
+      "featured": false,
+      "image": "bluetooth-speaker.svg",
+      "imageAlt": { "en": "Cylindrical teal portable speaker", "es": "Altavoz portátil cilíndrico turquesa" }
+    },
+    {
+      "id": "usb-microphone",
+      "name": { "en": "USB Condenser Microphone", "es": "Micrófono USB de condensador" },
+      "description": {
+        "en": "Plug-and-play studio microphone for podcasts, streaming and voice calls.",
+        "es": "Micrófono de estudio plug-and-play para podcasts, streaming y llamadas."
+      },
+      "categoryId": "audio",
+      "price": 79.0,
+      "rating": 4.3,
+      "ratingCount": 97,
+      "inStock": true,
+      "featured": false,
+      "image": "usb-microphone.svg",
+      "imageAlt": { "en": "Silver condenser microphone on a stand", "es": "Micrófono de condensador plateado sobre un soporte" }
+    },
+    {
+      "id": "vinyl-turntable",
+      "name": { "en": "Belt-Drive Turntable", "es": "Tocadiscos de correa" },
+      "description": {
+        "en": "Two-speed vinyl player with built-in preamp and wooden plinth.",
+        "es": "Tocadiscos de dos velocidades con preamplificador integrado y base de madera."
+      },
+      "categoryId": "audio",
+      "price": 249.0,
+      "rating": 4.9,
+      "ratingCount": 65,
+      "inStock": false,
+      "featured": false,
+      "image": "vinyl-turntable.svg",
+      "imageAlt": { "en": "Wooden turntable with a vinyl record", "es": "Tocadiscos de madera con un disco de vinilo" }
+    },
+    {
+      "id": "soundbar",
+      "name": { "en": "Compact Soundbar", "es": "Barra de sonido compacta" },
+      "description": {
+        "en": "Slim 2.1 soundbar with a wireless subwoofer for clear dialogue and punchy bass.",
+        "es": "Barra de sonido 2.1 delgada con subwoofer inalámbrico para diálogos claros y graves potentes."
+      },
+      "categoryId": "audio",
+      "price": 199.0,
+      "rating": 4.2,
+      "ratingCount": 74,
+      "inStock": true,
+      "featured": false,
+      "image": "soundbar.svg",
+      "imageAlt": { "en": "Black soundbar mounted under a television", "es": "Barra de sonido negra montada bajo un televisor" }
+    },
+    {
+      "id": "smartwatch",
+      "name": { "en": "Fitness Smartwatch", "es": "Smartwatch deportivo" },
+      "description": {
+        "en": "Tracks workouts, heart rate and sleep, with a bright always-on display.",
+        "es": "Registra entrenamientos, frecuencia cardíaca y sueño, con pantalla siempre encendida."
+      },
+      "categoryId": "wearables",
+      "price": 159.0,
+      "rating": 4.4,
+      "ratingCount": 530,
+      "inStock": true,
+      "featured": true,
+      "image": "smartwatch.svg",
+      "imageAlt": { "en": "Round smartwatch with a green fitness face", "es": "Smartwatch redondo con esfera deportiva verde" }
+    },
+    {
+      "id": "fitness-band",
+      "name": { "en": "Activity Tracker Band", "es": "Pulsera de actividad" },
+      "description": {
+        "en": "Lightweight band that counts steps, calories and active minutes all week.",
+        "es": "Pulsera ligera que cuenta pasos, calorías y minutos activos durante toda la semana."
+      },
+      "categoryId": "wearables",
+      "price": 39.9,
+      "rating": 3.9,
+      "ratingCount": 144,
+      "inStock": true,
+      "featured": false,
+      "image": "fitness-band.svg",
+      "imageAlt": { "en": "Slim black fitness band on a wrist", "es": "Pulsera deportiva negra y delgada en una muñeca" }
+    },
+    {
+      "id": "smart-ring",
+      "name": { "en": "Sleep Tracking Ring", "es": "Anillo de seguimiento del sueño" },
+      "description": {
+        "en": "Titanium ring that measures sleep stages, resting pulse and recovery.",
+        "es": "Anillo de titanio que mide las fases del sueño, el pulso en reposo y la recuperación."
+      },
+      "categoryId": "wearables",
+      "price": 299.0,
+      "rating": 3.8,
+      "ratingCount": 41,
+      "inStock": true,
+      "featured": false,
+      "image": "smart-ring.svg",
+      "imageAlt": { "en": "Silver smart ring on a finger", "es": "Anillo inteligente plateado en un dedo" }
+    },
+    {
+      "id": "smart-glasses",
+      "name": { "en": "Audio Smart Glasses", "es": "Gafas inteligentes de audio" },
+      "description": {
+        "en": "Open-ear speakers and a microphone built into classic frames.",
+        "es": "Altavoces de oído abierto y micrófono integrados en una montura clásica."
+      },
+      "categoryId": "wearables",
+      "price": 219.0,
+      "rating": 3.4,
+      "ratingCount": 58,
+      "inStock": false,
+      "featured": false,
+      "image": "smart-glasses.svg",
+      "imageAlt": { "en": "Dark-frame smart glasses", "es": "Gafas inteligentes de montura oscura" }
+    },
+    {
+      "id": "heart-rate-strap",
+      "name": { "en": "Chest Heart-Rate Strap", "es": "Cinta cardiaca de pecho" },
+      "description": {
+        "en": "Accurate chest strap that pairs with bikes, watches and training apps.",
+        "es": "Cinta de pecho precisa que se vincula con bicicletas, relojes y apps de entrenamiento."
+      },
+      "categoryId": "wearables",
+      "price": 29.0,
+      "rating": 4.7,
+      "ratingCount": 286,
+      "inStock": true,
+      "featured": false,
+      "image": "heart-rate-strap.svg",
+      "imageAlt": { "en": "Black elastic chest strap with sensor", "es": "Cinta elástica negra de pecho con sensor" }
+    },
+    {
+      "id": "smart-bulb",
+      "name": { "en": "Smart LED Bulb", "es": "Bombilla LED inteligente" },
+      "description": {
+        "en": "Dimmable color bulb controlled from your phone or with your voice.",
+        "es": "Bombilla de color regulable controlada desde el teléfono o con la voz."
+      },
+      "categoryId": "home",
+      "price": 14.9,
+      "rating": 4.5,
+      "ratingCount": 880,
+      "inStock": true,
+      "featured": true,
+      "image": "smart-bulb.svg",
+      "imageAlt": { "en": "Glowing blue smart light bulb", "es": "Bombilla inteligente azul brillante" }
+    },
+    {
+      "id": "smart-plug",
+      "name": { "en": "Wi-Fi Smart Plug", "es": "Enchufe Wi-Fi inteligente" },
+      "description": {
+        "en": "Schedule any appliance and track its energy use from the app.",
+        "es": "Programa cualquier electrodoméstico y controla su consumo desde la app."
+      },
+      "categoryId": "home",
+      "price": 9.99,
+      "rating": 4.1,
+      "ratingCount": 1203,
+      "inStock": true,
+      "featured": false,
+      "image": "smart-plug.svg",
+      "imageAlt": { "en": "White wall-mounted smart plug", "es": "Enchufe inteligente blanco de pared" }
+    },
+    {
+      "id": "robot-vacuum",
+      "name": { "en": "Robot Vacuum", "es": "Aspiradora robot" },
+      "description": {
+        "en": "Maps your floors and returns to its dock when the battery runs low.",
+        "es": "Mapea tus suelos y vuelve a su base cuando la batería está baja."
+      },
+      "categoryId": "home",
+      "price": 279.0,
+      "rating": 4.3,
+      "ratingCount": 156,
+      "inStock": true,
+      "featured": true,
+      "image": "robot-vacuum.svg",
+      "imageAlt": { "en": "Round robot vacuum on a wooden floor", "es": "Aspiradora robot redonda sobre suelo de madera" }
+    },
+    {
+      "id": "coffee-grinder",
+      "name": { "en": "Burr Coffee Grinder", "es": "Molinillo de café de muelas" },
+      "description": {
+        "en": "Adjustable conical burrs for everything from espresso to French press.",
+        "es": "Muelas cónicas ajustables para todo, desde espresso hasta prensa francesa."
+      },
+      "categoryId": "home",
+      "price": 64.5,
+      "rating": 4.8,
+      "ratingCount": 233,
+      "inStock": true,
+      "featured": false,
+      "image": "coffee-grinder.svg",
+      "imageAlt": { "en": "Compact coffee grinder with a glass jar", "es": "Molinillo de café compacto con tarro de cristal" }
+    },
+    {
+      "id": "desk-lamp",
+      "name": { "en": "LED Desk Lamp", "es": "Lámpara de escritorio LED" },
+      "description": {
+        "en": "Eye-friendly lamp with five brightness levels and a USB charging port.",
+        "es": "Lámpara de luz amable con cinco niveles de brillo y puerto de carga USB."
+      },
+      "categoryId": "home",
+      "price": 34.0,
+      "rating": 4.2,
+      "ratingCount": 119,
+      "inStock": false,
+      "featured": false,
+      "image": "desk-lamp.svg",
+      "imageAlt": { "en": "White arm desk lamp", "es": "Lámpara de escritorio blanca con brazo articulado" }
+    },
+    {
+      "id": "mirrorless-camera",
+      "name": { "en": "Mirrorless Camera", "es": "Cámara sin espejo" },
+      "description": {
+        "en": "24-megapixel sensor with fast autofocus and 4K video recording.",
+        "es": "Sensor de 24 megapíxeles con enfoque rápido y grabación de vídeo 4K."
+      },
+      "categoryId": "photo",
+      "price": 399.0,
+      "rating": 4.8,
+      "ratingCount": 97,
+      "inStock": true,
+      "featured": true,
+      "image": "mirrorless-camera.svg",
+      "imageAlt": { "en": "Compact black mirrorless camera", "es": "Cámara sin espejo compacta y negra" }
+    },
+    {
+      "id": "action-camera",
+      "name": { "en": "4K Action Camera", "es": "Cámara de acción 4K" },
+      "description": {
+        "en": "Rugged waterproof camera for mountain bikes, surf and travel.",
+        "es": "Cámara resistente al agua para bicicleta de montaña, surf y viajes."
+      },
+      "categoryId": "photo",
+      "price": 189.0,
+      "rating": 4.5,
+      "ratingCount": 176,
+      "inStock": true,
+      "featured": false,
+      "image": "action-camera.svg",
+      "imageAlt": { "en": "Small rugged action camera", "es": "Pequeña cámara de acción resistente" }
+    },
+    {
+      "id": "travel-tripod",
+      "name": { "en": "Travel Tripod", "es": "Trípode de viaje" },
+      "description": {
+        "en": "Carbon-fiber tripod that folds to the size of a water bottle.",
+        "es": "Trípode de fibra de carbono que se pliega al tamaño de una botella de agua."
+      },
+      "categoryId": "photo",
+      "price": 45.0,
+      "rating": 4.4,
+      "ratingCount": 201,
+      "inStock": true,
+      "featured": false,
+      "image": "travel-tripod.svg",
+      "imageAlt": { "en": "Folded carbon tripod on a table", "es": "Trípode de carbono plegado sobre una mesa" }
+    },
+    {
+      "id": "ring-light",
+      "name": { "en": "LED Ring Light Kit", "es": "Kit de aro de luz LED" },
+      "description": {
+        "en": "Dimmable ring light with stand and phone holder for video calls and reels.",
+        "es": "Aro de luz regulable con soporte y sujetador de teléfono para videollamadas y reels."
+      },
+      "categoryId": "photo",
+      "price": 27.5,
+      "rating": 4.1,
+      "ratingCount": 340,
+      "inStock": true,
+      "featured": false,
+      "image": "ring-light.svg",
+      "imageAlt": { "en": "Ring light on a stand with phone holder", "es": "Aro de luz sobre soporte con sujetador de teléfono" }
+    },
+    {
+      "id": "instant-printer",
+      "name": { "en": "Instant Photo Printer", "es": "Impresora fotográfica instantánea" },
+      "description": {
+        "en": "Prints credit-card-sized photos from your phone over Bluetooth.",
+        "es": "Imprime fotos de tamaño tarjeta desde tu teléfono por Bluetooth."
+      },
+      "categoryId": "photo",
+      "price": 99.0,
+      "rating": 3.7,
+      "ratingCount": 62,
+      "inStock": false,
+      "featured": false,
+      "image": "instant-printer.svg",
+      "imageAlt": { "en": "Small pocket photo printer with a printed photo", "es": "Pequeña impresora fotográfica de bolsillo con una foto impresa" }
+    },
+    {
+      "id": "leather-wallet",
+      "name": { "en": "Slim Leather Wallet", "es": "Billetera de piel delgada" },
+      "description": {
+        "en": "Full-grain leather wallet with RFID-blocking pockets for six cards.",
+        "es": "Billetera de piel de grano completo con bolsillos RFID para seis tarjetas."
+      },
+      "categoryId": "accessories",
+      "price": 38.0,
+      "rating": 5.0,
+      "ratingCount": 18,
+      "inStock": true,
+      "featured": false,
+      "image": "leather-wallet.svg",
+      "imageAlt": { "en": "Brown leather bifold wallet", "es": "Billetera de piel marrón plegable" }
+    },
+    {
+      "id": "laptop-sleeve",
+      "name": { "en": "14-inch Laptop Sleeve", "es": "Funda para portátil de 14 pulgadas" },
+      "description": {
+        "en": "Water-resistant felt sleeve with a padded interior and front pocket.",
+        "es": "Funda de fieltro resistente al agua con interior acolchado y bolsillo delantero."
+      },
+      "categoryId": "accessories",
+      "price": 24.9,
+      "rating": 4.2,
+      "ratingCount": 150,
+      "inStock": true,
+      "featured": false,
+      "image": "laptop-sleeve.svg",
+      "imageAlt": { "en": "Gray felt laptop sleeve", "es": "Funda de fieltro gris para portátil" }
+    },
+    {
+      "id": "usb-c-hub",
+      "name": { "en": "7-in-1 USB-C Hub", "es": "Hub USB-C de 7 en 1" },
+      "description": {
+        "en": "HDMI, SD card reader and three USB ports in one slim adapter.",
+        "es": "HDMI, lector de tarjetas SD y tres puertos USB en un adaptador compacto."
+      },
+      "categoryId": "accessories",
+      "price": 54.9,
+      "rating": 4.5,
+      "ratingCount": 412,
+      "inStock": true,
+      "featured": true,
+      "image": "usb-c-hub.svg",
+      "imageAlt": { "en": "Slim gray USB-C hub", "es": "Hub USB-C delgado y gris" }
+    },
+    {
+      "id": "phone-stand",
+      "name": { "en": "Adjustable Phone Stand", "es": "Soporte ajustable para teléfono" },
+      "description": {
+        "en": "Aluminum stand with three viewing angles, great for video calls.",
+        "es": "Soporte de aluminio con tres ángulos de visión, ideal para videollamadas."
+      },
+      "categoryId": "accessories",
+      "price": 12.5,
+      "rating": 3.0,
+      "ratingCount": 19,
+      "inStock": true,
+      "featured": false,
+      "image": "phone-stand.svg",
+      "imageAlt": { "en": "Silver aluminum phone stand holding a phone", "es": "Soporte plateado de aluminio sujetando un teléfono" }
+    }
+  ]
+}

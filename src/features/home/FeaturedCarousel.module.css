@@ -1,0 +1,70 @@
+.region {
+  position: relative;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.heading {
+  margin: 0;
+  font-size: var(--font-size-xl);
+  line-height: var(--line-height-heading);
+}
+
+/* Clips the track to one slide. pan-y keeps vertical page scrolling working on touch. */
+.viewport {
+  overflow: hidden;
+  touch-action: pan-y;
+  border-radius: var(--radius-lg);
+}
+
+.track {
+  display: flex;
+  transition: transform var(--duration-base) var(--ease-standard);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+}
+
+/* 44px hit area around a small visual dot (touch target size). */
+.dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: var(--radius-full);
+}
+
+.dotMark {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-border);
+}
+
+.dot[aria-current='true'] .dotMark {
+  background: var(--color-primary);
+}

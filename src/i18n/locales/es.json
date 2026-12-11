@@ -1,0 +1,106 @@
+{
+  "common": {
+    "close": "Cerrar",
+    "skipToContent": "Saltar al contenido",
+    "ratingLabel": "Valorado con {{value}} de {{max}}",
+    "ratingCount_one": "{{formattedCount}} valoración",
+    "ratingCount_other": "{{formattedCount}} valoraciones"
+  },
+  "meta": {
+    "title": "Demo Market — Tienda demo",
+    "description": "Demo Market: una pequeña tienda en línea de demostración. En realidad no se vende nada."
+  },
+  "header": {
+    "demoBanner": "Sitio demo — nada de aquí está a la venta."
+  },
+  "footer": {
+    "demoNotice": "Este es un proyecto demo. Nada de aquí está a la venta.",
+    "copyright": "© {{year}} Demo Market"
+  },
+  "languageSelector": {
+    "label": "Idioma",
+    "options": {
+      "en": "English",
+      "es": "Español"
+    }
+  },
+  "categories": {
+    "audio": "Audio",
+    "wearables": "Wearables",
+    "home": "Hogar",
+    "photo": "Foto",
+    "accessories": "Accesorios"
+  },
+  "buy": {
+    "dialog": {
+      "title": "Esta es una página de demostración",
+      "body": "En realidad no comprarás \"{{product}}\". Esta tienda es un proyecto de demostración. Si te gusta, puedes donar de forma opcional.",
+      "cancel": "Cancelar",
+      "donate": "Continuar para donar"
+    }
+  },
+  "catalog": {
+    "heading": "Catálogo",
+    "resultCount_one": "{{count}} producto",
+    "resultCount_other": "{{count}} productos",
+    "search": {
+      "label": "Buscar productos",
+      "placeholder": "Buscar productos…",
+      "clear": "Borrar"
+    },
+    "sort": {
+      "label": "Ordenar por",
+      "options": {
+        "featured": "Destacados",
+        "priceAsc": "Precio: de menor a mayor",
+        "priceDesc": "Precio: de mayor a menor",
+        "rating": "Mejor valorados",
+        "name": "Nombre A–Z"
+      }
+    },
+    "filters": {
+      "title": "Filtros",
+      "button": "Filtros ({{count}})",
+      "category": "Categoría",
+      "categoryWithCount": "{{label}} ({{count}})",
+      "price": "Precio",
+      "minPrice": "Precio mínimo",
+      "maxPrice": "Precio máximo",
+      "rating": "Valoración mínima",
+      "ratingAny": "Cualquier valoración",
+      "ratingOption": "{{value}} estrellas o más",
+      "availability": "Disponibilidad",
+      "inStockOnly": "Solo en stock",
+      "reset": "Restablecer todo",
+      "apply_one": "Ver {{count}} producto",
+      "apply_other": "Ver {{count}} productos"
+    },
+    "empty": {
+      "message": "Ningún producto coincide con la búsqueda y los filtros.",
+      "reset": "Borrar filtros"
+    },
+    "card": {
+      "buy": "Comprar",
+      "buyProduct": "Comprar {{product}}",
+      "outOfStock": "Agotado"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Compra en la tienda demo",
+      "subtitle": "Explora algunos productos destacados y luego el catálogo completo. En realidad no se vende nada: es un proyecto de muestra.",
+      "cta": "Ver el catálogo"
+    },
+    "featured": {
+      "title": "Productos destacados"
+    }
+  },
+  "carousel": {
+    "previous": "Diapositiva anterior",
+    "next": "Siguiente diapositiva",
+    "pause": "Pausar reproducción automática",
+    "play": "Reanudar reproducción automática",
+    "goTo": "Ir a la diapositiva {{n}}",
+    "slideCount": "{{current}} de {{total}}"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "common": {
+    "close": "Close",
+    "skipToContent": "Skip to content",
+    "ratingLabel": "Rated {{value}} out of {{max}}",
+    "ratingCount_one": "{{formattedCount}} rating",
+    "ratingCount_other": "{{formattedCount}} ratings"
+  },
+  "meta": {
+    "title": "Demo Market — Demo store",
+    "description": "Demo Market: a small demo e-commerce storefront. Nothing is actually sold."
+  },
+  "header": {
+    "demoBanner": "Demo site — nothing here is for sale."
+  },
+  "footer": {
+    "demoNotice": "This is a demo project. Nothing here is for sale.",
+    "copyright": "© {{year}} Demo Market"
+  },
+  "languageSelector": {
+    "label": "Language",
+    "options": {
+      "en": "English",
+      "es": "Español"
+    }
+  },
+  "categories": {
+    "audio": "Audio",
+    "wearables": "Wearables",
+    "home": "Home",
+    "photo": "Photo",
+    "accessories": "Accessories"
+  },
+  "buy": {
+    "dialog": {
+      "title": "This is a demo page",
+      "body": "You won't actually buy \"{{product}}\". This store is a demo project. If you like it, you can optionally donate.",
+      "cancel": "Cancel",
+      "donate": "Continue to donate"
+    }
+  },
+  "catalog": {
+    "heading": "Catalog",
+    "resultCount_one": "{{count}} product",
+    "resultCount_other": "{{count}} products",
+    "search": {
+      "label": "Search products",
+      "placeholder": "Search products…",
+      "clear": "Clear"
+    },
+    "sort": {
+      "label": "Sort by",
+      "options": {
+        "featured": "Featured",
+        "priceAsc": "Price: low to high",
+        "priceDesc": "Price: high to low",
+        "rating": "Top rated",
+        "name": "Name A–Z"
+      }
+    },
+    "filters": {
+      "title": "Filters",
+      "button": "Filters ({{count}})",
+      "category": "Category",
+      "categoryWithCount": "{{label}} ({{count}})",
+      "price": "Price",
+      "minPrice": "Min price",
+      "maxPrice": "Max price",
+      "rating": "Minimum rating",
+      "ratingAny": "Any rating",
+      "ratingOption": "{{value}} stars & up",
+      "availability": "Availability",
+      "inStockOnly": "In stock only",
+      "reset": "Reset all",
+      "apply_one": "Show {{count}} product",
+      "apply_other": "Show {{count}} products"
+    },
+    "empty": {
+      "message": "No products match your search and filters.",
+      "reset": "Clear filters"
+    },
+    "card": {
+      "buy": "Buy",
+      "buyProduct": "Buy {{product}}",
+      "outOfStock": "Out of stock"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Shop the demo store",
+      "subtitle": "Browse a few featured gadgets, then explore the full catalog. Nothing is actually for sale: this is a showcase project.",
+      "cta": "Browse the catalog"
+    },
+    "featured": {
+      "title": "Featured products"
+    }
+  },
+  "carousel": {
+    "previous": "Previous slide",
+    "next": "Next slide",
+    "pause": "Pause autoplay",
+    "play": "Play autoplay",
+    "goTo": "Go to slide {{n}}",
+    "slideCount": "{{current}} of {{total}}"
+  }
+}

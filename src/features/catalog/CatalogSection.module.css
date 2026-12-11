@@ -1,0 +1,64 @@
+.section {
+  padding-block: var(--space-10);
+}
+
+.heading {
+  margin: 0 0 var(--space-4);
+  font-size: var(--font-size-2xl);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.sidebar {
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.results {
+  min-width: 0;
+}
+
+.count {
+  margin: 0 0 var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.drawer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.drawerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.drawerTitle {
+  margin: 0;
+  font-size: var(--font-size-xl);
+}
+
+/* Sidebar layout from 900px (breakpoint literal, see tokens.css). */
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+}

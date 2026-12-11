@@ -1,0 +1,25 @@
+/* Skip link: hidden until it receives keyboard focus. */
+.skipLink {
+  position: absolute;
+  top: -100px;
+  left: var(--space-4);
+  z-index: calc(var(--z-modal) + 1);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  font-weight: 600;
+}
+
+.skipLink:focus {
+  top: var(--space-4);
+}
+
+.main {
+  outline: none; /* programmatic focus target for the skip link only */
+}
+
+.section {
+  padding-block: var(--space-10);
+}

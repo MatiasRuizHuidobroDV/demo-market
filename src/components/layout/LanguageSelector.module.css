@@ -1,0 +1,18 @@
+/* Minimal until T04 tokens land: no raw colours, inherits from the page. */
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.875rem;
+}
+
+.select {
+  font: inherit;
+  font-size: 0.875rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: 0 0.5rem;
+}

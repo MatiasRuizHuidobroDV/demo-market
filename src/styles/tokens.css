@@ -1,0 +1,106 @@
+/*
+ * Design tokens — see .specs/05-design.md.
+ *
+ * Breakpoints (mobile-first, min-width). CSS custom properties cannot be used
+ * inside @media queries, so the literal values are written out in each rule:
+ *   600px  — 2-col grids, larger gutters
+ *   900px  — 3-col grids, sidebar filters, side-by-side carousel slides
+ *   1200px — 4-col grids
+ *
+ * All text/background pairs meet WCAG AA (>= 4.5:1).
+ */
+
+:root {
+  /* Colour */
+  color-scheme: light;
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #111827;
+  --color-text-muted: #4b5563;
+  --color-border: #d1d5db;
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-contrast: #ffffff;
+  --color-accent: #b45309;
+  --color-success: #15803d;
+  --color-danger: #b91c1c;
+  --color-warning-bg: #fef3c7;
+  --color-warning-text: #78350f;
+  --color-overlay: rgb(17 24 39 / 0.6);
+
+  /* Type */
+  --font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem);
+  --font-size-xl: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+  --font-size-2xl: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+  --line-height-body: 1.5;
+  --line-height-heading: 1.2;
+
+  /* Space (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgb(17 24 39 / 0.06);
+  --shadow-md: 0 4px 12px rgb(17 24 39 / 0.08);
+  --shadow-lg: 0 12px 32px rgb(17 24 39 / 0.16);
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layout */
+  --container-max: 1200px;
+  --gutter: var(--space-4);
+
+  /* Focus */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* Stacking */
+  --z-header: 100;
+  --z-modal: 1000;
+}
+
+@media (min-width: 600px) {
+  :root {
+    --gutter: var(--space-6);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark; /* native controls (select, scrollbars) follow the theme */
+    --color-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-text: #f1f5f9;
+    --color-text-muted: #cbd5e1;
+    --color-border: #475569;
+    --color-primary: #818cf8;
+    --color-primary-hover: #a5b4fc;
+    --color-primary-contrast: #0f172a;
+    --color-accent: #fbbf24;
+    --color-success: #4ade80;
+    --color-danger: #f87171;
+    --color-warning-bg: #451a03;
+    --color-warning-text: #fde68a;
+    --color-overlay: rgb(0 0 0 / 0.7);
+  }
+}
