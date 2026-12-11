@@ -34,7 +34,3 @@ The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) d
 The build sets `VITE_BASE` to `/<repo-name>/` automatically. The app uses client-side state only, with no routes, so no 404 fallback page is needed.
 
 For a custom domain at the site root, change the base path in the workflow's `Build` step to `VITE_BASE: /`. To test the sub-path locally, run `VITE_BASE=/demo-market/ npm run build` and serve `dist/` under that path.
-
-## Specs
-
-Requirements, architecture, data model, i18n and design rules live in [`.specs/`](.specs/README.md). Tasks are in [`.specs/tasks/`](.specs/tasks/).
