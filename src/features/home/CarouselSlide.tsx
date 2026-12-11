@@ -1,9 +1,8 @@
 import { useTranslation } from 'react-i18next';
-import { Button } from '@/components/ui/Button';
 import { cx } from '@/components/ui/cx';
 import { assetUrl } from '@/config/site';
 import type { Product } from '@/data/types';
-import { useBuyDialog } from '@/features/buy/useBuyDialog';
+import { AddToCartControl } from '@/features/cart/AddToCartControl';
 import { useLocale } from '@/i18n/useLocale';
 import styles from './CarouselSlide.module.css';
 
@@ -19,7 +18,6 @@ export interface CarouselSlideProps {
 export function CarouselSlide({ product, position, total, active }: CarouselSlideProps) {
   const { t } = useTranslation();
   const { formatPrice, localize } = useLocale();
-  const { openBuy } = useBuyDialog();
 
   const name = localize(product.name);
   const outOfStock = !product.inStock;
@@ -49,21 +47,10 @@ export function CarouselSlide({ product, position, total, active }: CarouselSlid
         <h3 className={styles.name}>{name}</h3>
         <p className={styles.description}>{localize(product.description)}</p>
         <p className={styles.price}>{formatPrice(product.price)}</p>
-        <Button
-          className={styles.buy}
-          aria-label={
-            outOfStock
-              ? t('catalog.card.outOfStock')
-              : t('catalog.card.buyProduct', { product: name })
-          }
-          aria-disabled={outOfStock || undefined}
-          onClick={(event) => {
-            if (outOfStock) return;
-            openBuy(product, event.currentTarget);
-          }}
-        >
-          {outOfStock ? t('catalog.card.outOfStock') : t('catalog.card.buy')}
-        </Button>
+        <div className={styles.actions}>
+          {outOfStock && <p className={styles.soldOut}>{t('catalog.card.outOfStock')}</p>}
+          {!outOfStock && <AddToCartControl product={product} name={name} />}
+        </div>
       </div>
     </div>
   );

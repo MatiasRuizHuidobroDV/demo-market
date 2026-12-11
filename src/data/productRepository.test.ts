@@ -14,7 +14,7 @@ describe('productRepository', () => {
 
   it('exposes 24 products in 5 categories', () => {
     expect(products).toHaveLength(24);
-    expect(categories.map((c) => c.id)).toEqual(['audio', 'wearables', 'home', 'photo', 'accessories']);
+    expect(categories.map((c) => c.id)).toEqual(['minis', 'terrain', 'dice', 'gear', 'painting']);
   });
 
   it('has unique product ids', () => {
@@ -33,7 +33,9 @@ describe('productRepository', () => {
     for (const product of products) {
       for (const locale of LOCALES) {
         expect(product.name[locale].trim(), `${product.id} name.${locale}`).not.toBe('');
-        expect(product.description[locale].trim(), `${product.id} description.${locale}`).not.toBe('');
+        expect(product.description[locale].trim(), `${product.id} description.${locale}`).not.toBe(
+          '',
+        );
         expect(product.imageAlt[locale].trim(), `${product.id} imageAlt.${locale}`).not.toBe('');
       }
     }

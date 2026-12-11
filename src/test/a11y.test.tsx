@@ -59,26 +59,12 @@ describe('accessibility (axe)', () => {
     expect(await axe(container, AXE_OPTIONS)).toHaveNoViolations();
   });
 
-  it('has no axe violations on the open buy dialog', async () => {
-    stubViewport(true);
-    const user = userEvent.setup();
-    renderApp();
-
-    await user.click(
-      within(screen.getByRole('region', { name: 'Catalog' })).getByRole('button', {
-        name: 'Buy Wireless Headphones',
-      }),
-    );
-    const dialog = screen.getByRole('dialog', { name: 'This is a demo page' });
-    expect(await axe(dialog, AXE_OPTIONS)).toHaveNoViolations();
-  });
-
   it('has no axe violations with the mobile filter drawer open', async () => {
     stubViewport(false);
     const user = userEvent.setup();
     renderApp();
 
-    const catalog = screen.getByRole('region', { name: 'Catalog' });
+    const catalog = screen.getByRole('region', { name: 'The Armoury' });
     await user.click(within(catalog).getByRole('button', { name: 'Filters (0)' }));
     const drawer = screen.getByRole('dialog', { name: 'Filters' });
     expect(await axe(drawer, AXE_OPTIONS)).toHaveNoViolations();

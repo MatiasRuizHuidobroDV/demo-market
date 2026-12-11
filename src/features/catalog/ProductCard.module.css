@@ -5,14 +5,21 @@
   overflow: hidden;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-gold);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--duration-base) var(--ease-standard),
+    box-shadow var(--duration-base) var(--ease-standard);
 }
 
 /* Fixed 4:3 box so the card never shifts while the image loads. */
 .media {
   aspect-ratio: 4 / 3;
-  background: var(--color-bg);
+  background:
+    radial-gradient(circle at 50% 40%, rgb(226 169 63 / 0.18), transparent 70%),
+    var(--color-media-bg);
+  overflow: hidden;
 }
 
 .image {
@@ -20,6 +27,19 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
+  transition: transform var(--duration-slow) var(--ease-standard);
+}
+
+/* Hover lift only where a real pointer exists, so touch taps don't leave cards raised. */
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .card:hover .image {
+    transform: scale(1.03);
+  }
 }
 
 .body {
@@ -52,8 +72,11 @@
   font-size: var(--font-size-lg);
   font-weight: 700;
   color: var(--color-text);
+  font-variant-numeric: tabular-nums;
 }
 
-.buy {
+.actions {
+  display: grid;
+  gap: var(--space-2);
   margin-top: var(--space-2);
 }

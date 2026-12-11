@@ -13,9 +13,9 @@ describe('Hero', () => {
   it('renders the tagline as the h1 with a CTA to the catalog', () => {
     render(<Hero />);
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Shop the demo store' }),
+      screen.getByRole('heading', { level: 1, name: 'Forge your next encounter' }),
     ).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Browse the catalog' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Browse the armoury' })).toHaveAttribute(
       'href',
       '#catalog',
     );
@@ -25,7 +25,7 @@ describe('Hero', () => {
     await i18n.changeLanguage('es');
     render(<Hero />);
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Compra en la tienda demo' }),
+      screen.getByRole('heading', { level: 1, name: 'Forja tu próximo encuentro' }),
     ).toBeInTheDocument();
   });
 });

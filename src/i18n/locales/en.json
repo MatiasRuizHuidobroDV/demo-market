@@ -7,15 +7,17 @@
     "ratingCount_other": "{{formattedCount}} ratings"
   },
   "meta": {
-    "title": "Demo Market — Demo store",
-    "description": "Demo Market: a small demo e-commerce storefront. Nothing is actually sold."
+    "title": "Hoardforge — 3D-printed minis, terrain & dice for tabletop RPGs",
+    "description": "Hoardforge: a demo storefront for 3D-modelled, printed and hand-painted miniatures, terrain and dice for tabletop RPGs. Nothing is actually sold."
   },
   "header": {
-    "demoBanner": "Demo site — nothing here is for sale."
+    "demoBanner": "Demo forge — no orders are actually fulfilled."
   },
   "footer": {
-    "demoNotice": "This is a demo project. Nothing here is for sale.",
-    "copyright": "© {{year}} Demo Market"
+    "demoNotice": "Hoardforge is a demo project: no miniatures are actually printed, painted or shipped.",
+    "copyright": "© {{year}} Hoardforge",
+    "builtBy": "Built by",
+    "paraleloLogoAlt": "Paralelo"
   },
   "languageSelector": {
     "label": "Language",
@@ -25,27 +27,45 @@
     }
   },
   "categories": {
-    "audio": "Audio",
-    "wearables": "Wearables",
-    "home": "Home",
-    "photo": "Photo",
-    "accessories": "Accessories"
+    "minis": "Miniatures",
+    "terrain": "Terrain & Scenery",
+    "dice": "Dice & Tokens",
+    "gear": "Table Gear",
+    "painting": "Paint & Commissions"
   },
   "buy": {
     "dialog": {
       "title": "This is a demo page",
-      "body": "You won't actually buy \"{{product}}\". This store is a demo project. If you like it, you can optionally donate.",
+      "body": "You won't actually receive \"{{product}}\": this forge is a demo project. If you like it, you can optionally donate.",
       "cancel": "Cancel",
       "donate": "Continue to donate"
     }
   },
+  "cart": {
+    "button": "Cart",
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "total": "Total",
+    "remove": "Remove",
+    "removeProduct": "Remove {{product}} from cart",
+    "increase": "Add one more {{product}}",
+    "decrease": "Remove one {{product}}",
+    "checkout": {
+      "button": "Checkout",
+      "title": "Checkout",
+      "body": "Nothing is charged and nothing is printed in this demo. The donation page is separate from this store and does not receive your cart total, so enter any amount you want to give there.",
+      "line": "{{quantity}} × {{name}}",
+      "back": "Back to cart",
+      "donate": "Continue to donate"
+    }
+  },
   "catalog": {
-    "heading": "Catalog",
+    "heading": "The Armoury",
     "resultCount_one": "{{count}} product",
     "resultCount_other": "{{count}} products",
     "search": {
       "label": "Search products",
-      "placeholder": "Search products…",
+      "placeholder": "Search minis, terrain, dice…",
       "clear": "Clear"
     },
     "sort": {
@@ -82,17 +102,23 @@
     "card": {
       "buy": "Buy",
       "buyProduct": "Buy {{product}}",
-      "outOfStock": "Out of stock"
+      "outOfStock": "Out of stock",
+      "addToCart": "Add to cart",
+      "addProductToCart": "Add {{product}} to cart",
+      "quantityOf": "Quantity of {{product}}",
+      "decreaseQuantity": "Decrease quantity of {{product}}",
+      "increaseQuantity": "Increase quantity of {{product}}"
     }
   },
   "home": {
     "hero": {
-      "title": "Shop the demo store",
-      "subtitle": "Browse a few featured gadgets, then explore the full catalog. Nothing is actually for sale: this is a showcase project.",
-      "cta": "Browse the catalog"
+      "eyebrow": "3D modelled · printed · hand-painted",
+      "title": "Forge your next encounter",
+      "subtitle": "Miniatures, dungeon terrain and dice for tabletop RPGs: modelled, resin-printed and painted by hand. Browse the featured hoard, then explore the full armoury. This is a demo, so nothing is actually for sale.",
+      "cta": "Browse the armoury"
     },
     "featured": {
-      "title": "Featured products"
+      "title": "Featured from the hoard"
     }
   },
   "carousel": {

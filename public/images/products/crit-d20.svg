@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Large twenty-sided die showing 20</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b1a7a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><polygon points="0,-190 165,-95 165,95 0,190 -165,95 -165,-95"/><polygon points="0,-95 82,47 -82,47"/><line x1="0" y1="-95" x2="0" y2="-190"/><line x1="0" y1="-95" x2="165" y2="-95"/><line x1="0" y1="-95" x2="-165" y2="-95"/><line x1="82" y1="47" x2="165" y2="-95"/><line x1="82" y1="47" x2="165" y2="95"/><line x1="82" y1="47" x2="0" y2="190"/><line x1="-82" y1="47" x2="0" y2="190"/><line x1="-82" y1="47" x2="-165" y2="95"/><line x1="-82" y1="47" x2="-165" y2="-95"/></g><text x="0" y="22" font-family="Georgia,serif" font-size="72" font-weight="700" text-anchor="middle" fill="#f5c451">20</text></g>
+</svg>

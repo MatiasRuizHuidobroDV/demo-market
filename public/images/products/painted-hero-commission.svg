@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Painted hero miniature next to a paintbrush</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#9d174d"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="-40" cy="150" rx="70" ry="18"/><path d="M-40 -130 C-85 -130 -90 -80 -90 -50 L-110 140 H30 L10 -50 C10 -80 5 -130 -40 -130Z"/><path d="M110 150 L170 -60"/></g><g fill="#ef4444" fill-opacity="0.85" stroke="none"><path d="M-90 40 L-110 140 H30 L10 40Z"/></g><g fill="#22d3ee" fill-opacity="1" stroke="none"><circle cx="170" cy="-70" r="24"/></g></g>
+</svg>

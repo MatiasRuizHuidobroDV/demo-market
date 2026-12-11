@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Three fine paintbrushes</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#9d174d"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M-150 150 L100 -100"/><path d="M-90 170 L150 -70"/><path d="M-30 180 L190 -40"/></g><g fill="#f5c451" fill-opacity="1" stroke="none"><path d="M100 -100 l60 -60 l20 20 l-60 60Z"/><path d="M150 -70 l50 -50 l16 16 l-50 50Z"/></g></g>
+</svg>

@@ -63,8 +63,12 @@
   height: 10px;
   border-radius: var(--radius-full);
   background: var(--color-border);
+  transition:
+    background-color var(--duration-base) var(--ease-standard),
+    transform var(--duration-base) var(--ease-standard);
 }
 
 .dot[aria-current='true'] .dotMark {
   background: var(--color-primary);
+  transform: scale(1.25);
 }

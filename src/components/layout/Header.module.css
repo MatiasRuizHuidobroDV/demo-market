@@ -2,26 +2,65 @@
   position: sticky;
   top: 0;
   z-index: var(--z-header);
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  background: var(--color-header-bg);
+  color: var(--color-header-text);
+  border-bottom: 2px solid var(--color-gold);
+  box-shadow: var(--shadow-md);
 }
 
+/* Wraps onto two lines on narrow phones so the brand, cart and language picker never overflow. */
 .topRow {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
   min-height: 56px;
-  padding-block: var(--space-2);
+  padding-top: var(--space-5);
+  padding-bottom: var(--space-2);
 }
 
 .brand {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
-  font-size: var(--font-size-lg);
+  gap: var(--space-2);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-xl);
   font-weight: 700;
-  color: var(--color-text);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-header-text);
   text-decoration: none;
   white-space: nowrap;
+}
+
+.brandIcon {
+  width: 1.6em;
+  height: 1.6em;
+  color: var(--color-gold);
+  transition: transform var(--duration-slow) var(--ease-standard);
+}
+
+.brand:hover .brandIcon {
+  transform: rotate(60deg);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 100%;
+}
+
+/* Replayed by remounting the badge (keyed on the count) whenever the cart changes. */
+.badgeBump {
+  animation: badge-bump var(--duration-base) var(--ease-standard);
+}
+
+@keyframes badge-bump {
+  40% {
+    transform: scale(1.25);
+  }
 }

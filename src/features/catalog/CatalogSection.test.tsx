@@ -66,7 +66,7 @@ describe('CatalogSection', () => {
 
   it('is the labelled catalog region and shows every product by default', () => {
     renderSection();
-    expect(screen.getByRole('region', { name: 'Catalog' })).toHaveAttribute('id', 'catalog');
+    expect(screen.getByRole('region', { name: 'The Armoury' })).toHaveAttribute('id', 'catalog');
     expect(screen.getByText(countText(total))).toBeInTheDocument();
     expect(cardCount()).toBe(total);
   });
@@ -74,24 +74,24 @@ describe('CatalogSection', () => {
   it('narrows the grid after the search is debounced and mirrors it into the URL', async () => {
     const user = userEvent.setup();
     renderSection();
-    await user.type(screen.getByRole('searchbox', { name: 'Search products' }), 'headphones');
+    await user.type(screen.getByRole('searchbox', { name: 'Search products' }), 'dragon');
 
-    const expected = expectedCount({ query: 'headphones' });
+    const expected = expectedCount({ query: 'dragon' });
     await waitFor(() => expect(cardCount()).toBe(expected));
-    expect(window.location.search).toContain('q=headphones');
+    expect(window.location.search).toContain('q=dragon');
   });
 
   it('matches accented Spanish names when searching without accents', async () => {
     await i18n.changeLanguage('es');
     const user = userEvent.setup();
     renderSection();
-    await user.type(screen.getByRole('searchbox', { name: 'Buscar productos' }), 'camara');
+    await user.type(screen.getByRole('searchbox', { name: 'Buscar productos' }), 'picaro');
 
-    const expected = expectedCount({ query: 'camara' }, 'es');
+    const expected = expectedCount({ query: 'picaro' }, 'es');
     expect(expected).toBeGreaterThan(0);
     await waitFor(() => expect(cardCount()).toBe(expected));
     expect(
-      screen.getByRole('heading', { level: 3, name: 'Cámara sin espejo' }),
+      screen.getByRole('heading', { level: 3, name: 'Pícaro encapuchado, 28 mm' }),
     ).toBeInTheDocument();
   });
 
@@ -107,23 +107,23 @@ describe('CatalogSection', () => {
   it('reset all restores every product', async () => {
     const user = userEvent.setup();
     renderSection();
-    await user.click(screen.getByRole('checkbox', { name: /^Audio/ }));
-    await waitFor(() => expect(cardCount()).toBe(expectedCount({ categories: ['audio'] })));
+    await user.click(screen.getByRole('checkbox', { name: /^Miniatures/ }));
+    await waitFor(() => expect(cardCount()).toBe(expectedCount({ categories: ['minis'] })));
 
     await user.click(screen.getByRole('button', { name: 'Reset all' }));
     await waitFor(() => expect(cardCount()).toBe(total));
-    expect(screen.getByRole('checkbox', { name: /^Audio/ })).not.toBeChecked();
+    expect(screen.getByRole('checkbox', { name: /^Miniatures/ })).not.toBeChecked();
   });
 
   it('reproduces a deep-linked filtered view', () => {
-    window.history.replaceState(null, '', '/?cat=audio&max=100&sort=priceAsc');
+    window.history.replaceState(null, '', '/?cat=minis&max=100&sort=priceAsc');
     renderSection();
 
     expect(screen.getByLabelText('Sort by')).toHaveValue('priceAsc');
-    expect(screen.getByRole('checkbox', { name: /^Audio/ })).toBeChecked();
+    expect(screen.getByRole('checkbox', { name: /^Miniatures/ })).toBeChecked();
     expect(screen.getByLabelText('Max price')).toHaveValue(100);
     expect(cardCount()).toBe(
-      expectedCount({ categories: ['audio'], maxPrice: 100, sort: 'priceAsc' }),
+      expectedCount({ categories: ['minis'], maxPrice: 100, sort: 'priceAsc' }),
     );
   });
 
@@ -149,7 +149,7 @@ describe('CatalogSection', () => {
   it('uses the sidebar on desktop and not the drawer button', () => {
     renderSection();
     const sidebar = screen.getByRole('complementary', { name: 'Filters' });
-    expect(within(sidebar).getByRole('checkbox', { name: /^Audio/ })).toBeInTheDocument();
+    expect(within(sidebar).getByRole('checkbox', { name: /^Miniatures/ })).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /^Filters \(/ })).not.toBeInTheDocument();
   });
 
@@ -169,11 +169,11 @@ describe('CatalogSection', () => {
         within(drawer).getByRole('button', { name: `Show ${total} products` }),
       ).toBeInTheDocument();
 
-      await user.click(within(drawer).getByRole('checkbox', { name: /^Audio/ }));
-      const audioCount = expectedCount({ categories: ['audio'] });
+      await user.click(within(drawer).getByRole('checkbox', { name: /^Miniatures/ }));
+      const minisCount = expectedCount({ categories: ['minis'] });
       expect(
         within(drawer).getByRole('button', {
-          name: audioCount === 1 ? 'Show 1 product' : `Show ${audioCount} products`,
+          name: minisCount === 1 ? 'Show 1 product' : `Show ${minisCount} products`,
         }),
       ).toBeInTheDocument();
 
@@ -187,11 +187,11 @@ describe('CatalogSection', () => {
       renderSection();
       await user.click(screen.getByRole('button', { name: 'Filters (0)' }));
       const drawer = screen.getByRole('dialog', { name: 'Filters' });
-      await user.click(within(drawer).getByRole('checkbox', { name: /^Audio/ }));
+      await user.click(within(drawer).getByRole('checkbox', { name: /^Miniatures/ }));
       await user.click(within(drawer).getByRole('button', { name: /^Show / }));
 
       expect(screen.queryByRole('dialog', { name: 'Filters' })).not.toBeInTheDocument();
-      expect(cardCount()).toBe(expectedCount({ categories: ['audio'] }));
+      expect(cardCount()).toBe(expectedCount({ categories: ['minis'] }));
     });
   });
 });

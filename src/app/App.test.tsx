@@ -41,8 +41,8 @@ describe('App shell', () => {
   it('renders the featured and catalog placeholder sections with labelled headings', () => {
     renderApp();
     const main = screen.getByRole('main');
-    const featured = within(main).getByRole('region', { name: 'Featured products' });
-    const catalog = within(main).getByRole('region', { name: 'Catalog' });
+    const featured = within(main).getByRole('region', { name: 'Featured from the hoard' });
+    const catalog = within(main).getByRole('region', { name: 'The Armoury' });
     expect(featured).toHaveAttribute('id', 'featured');
     expect(catalog).toHaveAttribute('id', 'catalog');
   });
@@ -51,6 +51,8 @@ describe('App shell', () => {
     renderApp();
     const header = screen.getByRole('banner');
     expect(within(header).getByRole('combobox', { name: 'Language' })).toBeInTheDocument();
-    expect(within(header).getByText('Demo site — nothing here is for sale.')).toBeInTheDocument();
+    expect(
+      within(header).getByText('Demo forge — no orders are actually fulfilled.'),
+    ).toBeInTheDocument();
   });
 });

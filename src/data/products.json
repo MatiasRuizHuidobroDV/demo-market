@@ -1,389 +1,549 @@
 {
-  "categories": [{ "id": "audio" }, { "id": "wearables" }, { "id": "home" }, { "id": "photo" }, { "id": "accessories" }],
+  "categories": [
+    {
+      "id": "minis"
+    },
+    {
+      "id": "terrain"
+    },
+    {
+      "id": "dice"
+    },
+    {
+      "id": "gear"
+    },
+    {
+      "id": "painting"
+    }
+  ],
   "products": [
     {
-      "id": "wireless-headphones",
-      "name": { "en": "Wireless Headphones", "es": "Auriculares inalámbricos" },
-      "description": {
-        "en": "Over-ear headphones with 30-hour battery life and deep, balanced bass.",
-        "es": "Auriculares over-ear con 30 horas de batería y graves profundos y equilibrados."
+      "id": "ember-drake",
+      "name": {
+        "en": "Ember Drake, Huge Miniature",
+        "es": "Draco de brasas, miniatura enorme"
       },
-      "categoryId": "audio",
-      "price": 89.9,
-      "rating": 4.6,
-      "ratingCount": 312,
-      "inStock": true,
-      "featured": true,
-      "image": "wireless-headphones.svg",
-      "imageAlt": { "en": "Black wireless over-ear headphones", "es": "Auriculares inalámbricos negros over-ear" }
-    },
-    {
-      "id": "bluetooth-speaker",
-      "name": { "en": "Portable Bluetooth Speaker", "es": "Altavoz Bluetooth portátil" },
       "description": {
-        "en": "Waterproof speaker with 12 hours of playtime and a compact, rugged body.",
-        "es": "Altavoz resistente al agua con 12 horas de reproducción y carcasa compacta."
+        "en": "Resin-printed huge dragon with a posable wingspan and a flame-licked base. Ships unpainted and ready to prime.",
+        "es": "Dragón enorme impreso en resina, con alas articuladas y peana ardiente. Se envía sin pintar, listo para imprimar."
       },
-      "categoryId": "audio",
-      "price": 49.5,
-      "rating": 4.4,
-      "ratingCount": 208,
-      "inStock": true,
-      "featured": false,
-      "image": "bluetooth-speaker.svg",
-      "imageAlt": { "en": "Cylindrical teal portable speaker", "es": "Altavoz portátil cilíndrico turquesa" }
-    },
-    {
-      "id": "usb-microphone",
-      "name": { "en": "USB Condenser Microphone", "es": "Micrófono USB de condensador" },
-      "description": {
-        "en": "Plug-and-play studio microphone for podcasts, streaming and voice calls.",
-        "es": "Micrófono de estudio plug-and-play para podcasts, streaming y llamadas."
-      },
-      "categoryId": "audio",
-      "price": 79.0,
-      "rating": 4.3,
-      "ratingCount": 97,
-      "inStock": true,
-      "featured": false,
-      "image": "usb-microphone.svg",
-      "imageAlt": { "en": "Silver condenser microphone on a stand", "es": "Micrófono de condensador plateado sobre un soporte" }
-    },
-    {
-      "id": "vinyl-turntable",
-      "name": { "en": "Belt-Drive Turntable", "es": "Tocadiscos de correa" },
-      "description": {
-        "en": "Two-speed vinyl player with built-in preamp and wooden plinth.",
-        "es": "Tocadiscos de dos velocidades con preamplificador integrado y base de madera."
-      },
-      "categoryId": "audio",
-      "price": 249.0,
+      "categoryId": "minis",
+      "price": 89.0,
       "rating": 4.9,
-      "ratingCount": 65,
-      "inStock": false,
-      "featured": false,
-      "image": "vinyl-turntable.svg",
-      "imageAlt": { "en": "Wooden turntable with a vinyl record", "es": "Tocadiscos de madera con un disco de vinilo" }
-    },
-    {
-      "id": "soundbar",
-      "name": { "en": "Compact Soundbar", "es": "Barra de sonido compacta" },
-      "description": {
-        "en": "Slim 2.1 soundbar with a wireless subwoofer for clear dialogue and punchy bass.",
-        "es": "Barra de sonido 2.1 delgada con subwoofer inalámbrico para diálogos claros y graves potentes."
-      },
-      "categoryId": "audio",
-      "price": 199.0,
-      "rating": 4.2,
-      "ratingCount": 74,
-      "inStock": true,
-      "featured": false,
-      "image": "soundbar.svg",
-      "imageAlt": { "en": "Black soundbar mounted under a television", "es": "Barra de sonido negra montada bajo un televisor" }
-    },
-    {
-      "id": "smartwatch",
-      "name": { "en": "Fitness Smartwatch", "es": "Smartwatch deportivo" },
-      "description": {
-        "en": "Tracks workouts, heart rate and sleep, with a bright always-on display.",
-        "es": "Registra entrenamientos, frecuencia cardíaca y sueño, con pantalla siempre encendida."
-      },
-      "categoryId": "wearables",
-      "price": 159.0,
-      "rating": 4.4,
-      "ratingCount": 530,
+      "ratingCount": 212,
       "inStock": true,
       "featured": true,
-      "image": "smartwatch.svg",
-      "imageAlt": { "en": "Round smartwatch with a green fitness face", "es": "Smartwatch redondo con esfera deportiva verde" }
+      "image": "ember-drake.svg",
+      "imageAlt": {
+        "en": "Winged red dragon miniature breathing fire",
+        "es": "Miniatura de dragón rojo alado escupiendo fuego"
+      }
     },
     {
-      "id": "fitness-band",
-      "name": { "en": "Activity Tracker Band", "es": "Pulsera de actividad" },
-      "description": {
-        "en": "Lightweight band that counts steps, calories and active minutes all week.",
-        "es": "Pulsera ligera que cuenta pasos, calorías y minutos activos durante toda la semana."
+      "id": "tavern-brawler-pack",
+      "name": {
+        "en": "Tavern Brawler Pack (5 × 28 mm)",
+        "es": "Pack de camorristas de taberna (5 × 28 mm)"
       },
-      "categoryId": "wearables",
-      "price": 39.9,
-      "rating": 3.9,
-      "ratingCount": 144,
-      "inStock": true,
-      "featured": false,
-      "image": "fitness-band.svg",
-      "imageAlt": { "en": "Slim black fitness band on a wrist", "es": "Pulsera deportiva negra y delgada en una muñeca" }
-    },
-    {
-      "id": "smart-ring",
-      "name": { "en": "Sleep Tracking Ring", "es": "Anillo de seguimiento del sueño" },
       "description": {
-        "en": "Titanium ring that measures sleep stages, resting pulse and recovery.",
-        "es": "Anillo de titanio que mide las fases del sueño, el pulso en reposo y la recuperación."
+        "en": "Five bar-fight regulars in mid-swing: perfect bandits, guards or thugs. Printed in 0.025 mm resin.",
+        "es": "Cinco clientes habituales de taberna en plena pelea: ideales como bandidos, guardias o matones. Impresos en resina de 0,025 mm."
       },
-      "categoryId": "wearables",
-      "price": 299.0,
-      "rating": 3.8,
-      "ratingCount": 41,
-      "inStock": true,
-      "featured": false,
-      "image": "smart-ring.svg",
-      "imageAlt": { "en": "Silver smart ring on a finger", "es": "Anillo inteligente plateado en un dedo" }
-    },
-    {
-      "id": "smart-glasses",
-      "name": { "en": "Audio Smart Glasses", "es": "Gafas inteligentes de audio" },
-      "description": {
-        "en": "Open-ear speakers and a microphone built into classic frames.",
-        "es": "Altavoces de oído abierto y micrófono integrados en una montura clásica."
-      },
-      "categoryId": "wearables",
-      "price": 219.0,
-      "rating": 3.4,
-      "ratingCount": 58,
-      "inStock": false,
-      "featured": false,
-      "image": "smart-glasses.svg",
-      "imageAlt": { "en": "Dark-frame smart glasses", "es": "Gafas inteligentes de montura oscura" }
-    },
-    {
-      "id": "heart-rate-strap",
-      "name": { "en": "Chest Heart-Rate Strap", "es": "Cinta cardiaca de pecho" },
-      "description": {
-        "en": "Accurate chest strap that pairs with bikes, watches and training apps.",
-        "es": "Cinta de pecho precisa que se vincula con bicicletas, relojes y apps de entrenamiento."
-      },
-      "categoryId": "wearables",
-      "price": 29.0,
-      "rating": 4.7,
-      "ratingCount": 286,
-      "inStock": true,
-      "featured": false,
-      "image": "heart-rate-strap.svg",
-      "imageAlt": { "en": "Black elastic chest strap with sensor", "es": "Cinta elástica negra de pecho con sensor" }
-    },
-    {
-      "id": "smart-bulb",
-      "name": { "en": "Smart LED Bulb", "es": "Bombilla LED inteligente" },
-      "description": {
-        "en": "Dimmable color bulb controlled from your phone or with your voice.",
-        "es": "Bombilla de color regulable controlada desde el teléfono o con la voz."
-      },
-      "categoryId": "home",
-      "price": 14.9,
+      "categoryId": "minis",
+      "price": 24.9,
       "rating": 4.5,
-      "ratingCount": 880,
-      "inStock": true,
-      "featured": true,
-      "image": "smart-bulb.svg",
-      "imageAlt": { "en": "Glowing blue smart light bulb", "es": "Bombilla inteligente azul brillante" }
-    },
-    {
-      "id": "smart-plug",
-      "name": { "en": "Wi-Fi Smart Plug", "es": "Enchufe Wi-Fi inteligente" },
-      "description": {
-        "en": "Schedule any appliance and track its energy use from the app.",
-        "es": "Programa cualquier electrodoméstico y controla su consumo desde la app."
-      },
-      "categoryId": "home",
-      "price": 9.99,
-      "rating": 4.1,
-      "ratingCount": 1203,
-      "inStock": true,
-      "featured": false,
-      "image": "smart-plug.svg",
-      "imageAlt": { "en": "White wall-mounted smart plug", "es": "Enchufe inteligente blanco de pared" }
-    },
-    {
-      "id": "robot-vacuum",
-      "name": { "en": "Robot Vacuum", "es": "Aspiradora robot" },
-      "description": {
-        "en": "Maps your floors and returns to its dock when the battery runs low.",
-        "es": "Mapea tus suelos y vuelve a su base cuando la batería está baja."
-      },
-      "categoryId": "home",
-      "price": 279.0,
-      "rating": 4.3,
-      "ratingCount": 156,
-      "inStock": true,
-      "featured": true,
-      "image": "robot-vacuum.svg",
-      "imageAlt": { "en": "Round robot vacuum on a wooden floor", "es": "Aspiradora robot redonda sobre suelo de madera" }
-    },
-    {
-      "id": "coffee-grinder",
-      "name": { "en": "Burr Coffee Grinder", "es": "Molinillo de café de muelas" },
-      "description": {
-        "en": "Adjustable conical burrs for everything from espresso to French press.",
-        "es": "Muelas cónicas ajustables para todo, desde espresso hasta prensa francesa."
-      },
-      "categoryId": "home",
-      "price": 64.5,
-      "rating": 4.8,
-      "ratingCount": 233,
-      "inStock": true,
-      "featured": false,
-      "image": "coffee-grinder.svg",
-      "imageAlt": { "en": "Compact coffee grinder with a glass jar", "es": "Molinillo de café compacto con tarro de cristal" }
-    },
-    {
-      "id": "desk-lamp",
-      "name": { "en": "LED Desk Lamp", "es": "Lámpara de escritorio LED" },
-      "description": {
-        "en": "Eye-friendly lamp with five brightness levels and a USB charging port.",
-        "es": "Lámpara de luz amable con cinco niveles de brillo y puerto de carga USB."
-      },
-      "categoryId": "home",
-      "price": 34.0,
-      "rating": 4.2,
-      "ratingCount": 119,
-      "inStock": false,
-      "featured": false,
-      "image": "desk-lamp.svg",
-      "imageAlt": { "en": "White arm desk lamp", "es": "Lámpara de escritorio blanca con brazo articulado" }
-    },
-    {
-      "id": "mirrorless-camera",
-      "name": { "en": "Mirrorless Camera", "es": "Cámara sin espejo" },
-      "description": {
-        "en": "24-megapixel sensor with fast autofocus and 4K video recording.",
-        "es": "Sensor de 24 megapíxeles con enfoque rápido y grabación de vídeo 4K."
-      },
-      "categoryId": "photo",
-      "price": 399.0,
-      "rating": 4.8,
-      "ratingCount": 97,
-      "inStock": true,
-      "featured": true,
-      "image": "mirrorless-camera.svg",
-      "imageAlt": { "en": "Compact black mirrorless camera", "es": "Cámara sin espejo compacta y negra" }
-    },
-    {
-      "id": "action-camera",
-      "name": { "en": "4K Action Camera", "es": "Cámara de acción 4K" },
-      "description": {
-        "en": "Rugged waterproof camera for mountain bikes, surf and travel.",
-        "es": "Cámara resistente al agua para bicicleta de montaña, surf y viajes."
-      },
-      "categoryId": "photo",
-      "price": 189.0,
-      "rating": 4.5,
-      "ratingCount": 176,
-      "inStock": true,
-      "featured": false,
-      "image": "action-camera.svg",
-      "imageAlt": { "en": "Small rugged action camera", "es": "Pequeña cámara de acción resistente" }
-    },
-    {
-      "id": "travel-tripod",
-      "name": { "en": "Travel Tripod", "es": "Trípode de viaje" },
-      "description": {
-        "en": "Carbon-fiber tripod that folds to the size of a water bottle.",
-        "es": "Trípode de fibra de carbono que se pliega al tamaño de una botella de agua."
-      },
-      "categoryId": "photo",
-      "price": 45.0,
-      "rating": 4.4,
-      "ratingCount": 201,
-      "inStock": true,
-      "featured": false,
-      "image": "travel-tripod.svg",
-      "imageAlt": { "en": "Folded carbon tripod on a table", "es": "Trípode de carbono plegado sobre una mesa" }
-    },
-    {
-      "id": "ring-light",
-      "name": { "en": "LED Ring Light Kit", "es": "Kit de aro de luz LED" },
-      "description": {
-        "en": "Dimmable ring light with stand and phone holder for video calls and reels.",
-        "es": "Aro de luz regulable con soporte y sujetador de teléfono para videollamadas y reels."
-      },
-      "categoryId": "photo",
-      "price": 27.5,
-      "rating": 4.1,
       "ratingCount": 340,
       "inStock": true,
       "featured": false,
-      "image": "ring-light.svg",
-      "imageAlt": { "en": "Ring light on a stand with phone holder", "es": "Aro de luz sobre soporte con sujetador de teléfono" }
+      "image": "tavern-brawler-pack.svg",
+      "imageAlt": {
+        "en": "Three brawling tavern fighters on round bases",
+        "es": "Tres luchadores de taberna sobre peanas redondas"
+      }
     },
     {
-      "id": "instant-printer",
-      "name": { "en": "Instant Photo Printer", "es": "Impresora fotográfica instantánea" },
-      "description": {
-        "en": "Prints credit-card-sized photos from your phone over Bluetooth.",
-        "es": "Imprime fotos de tamaño tarjeta desde tu teléfono por Bluetooth."
+      "id": "hooded-rogue",
+      "name": {
+        "en": "Hooded Rogue, 28 mm",
+        "es": "Pícaro encapuchado, 28 mm"
       },
-      "categoryId": "photo",
-      "price": 99.0,
-      "rating": 3.7,
-      "ratingCount": 62,
+      "description": {
+        "en": "A sneaky dagger-wielder in a flowing cloak. The single-figure gateway to your next backstab.",
+        "es": "Un sigiloso pícaro con daga y capa ondeante. La figura perfecta para tu próxima puñalada por la espalda."
+      },
+      "categoryId": "minis",
+      "price": 9.5,
+      "rating": 4.7,
+      "ratingCount": 518,
+      "inStock": true,
+      "featured": false,
+      "image": "hooded-rogue.svg",
+      "imageAlt": {
+        "en": "Cloaked rogue figure holding a dagger",
+        "es": "Figura de pícaro con capa y una daga"
+      }
+    },
+    {
+      "id": "skeleton-horde",
+      "name": {
+        "en": "Skeleton Horde (20 pack)",
+        "es": "Horda de esqueletos (pack de 20)"
+      },
+      "description": {
+        "en": "Twenty rank-and-file skeletons with swappable shields and spears. Print-optimised for fast painting.",
+        "es": "Veinte esqueletos de tropa con escudos y lanzas intercambiables. Optimizados para pintar rápidamente."
+      },
+      "categoryId": "minis",
+      "price": 34.0,
+      "rating": 4.4,
+      "ratingCount": 276,
+      "inStock": true,
+      "featured": false,
+      "image": "skeleton-horde.svg",
+      "imageAlt": {
+        "en": "Grinning skull on a stack of bones",
+        "es": "Calavera sonriente sobre un montón de huesos"
+      }
+    },
+    {
+      "id": "mimic-chest",
+      "name": {
+        "en": "Mimic Chest Miniature",
+        "es": "Miniatura de cofre mímico"
+      },
+      "description": {
+        "en": "Looks like loot, bites like a monster. Hinged lid, lolling tongue and way too many teeth.",
+        "es": "Parece un tesoro, muerde como un monstruo. Tapa con bisagra, lengua colgante y demasiados dientes."
+      },
+      "categoryId": "minis",
+      "price": 18.0,
+      "rating": 4.8,
+      "ratingCount": 402,
       "inStock": false,
       "featured": false,
-      "image": "instant-printer.svg",
-      "imageAlt": { "en": "Small pocket photo printer with a printed photo", "es": "Pequeña impresora fotográfica de bolsillo con una foto impresa" }
+      "image": "mimic-chest.svg",
+      "imageAlt": {
+        "en": "Treasure chest with a toothy open mouth",
+        "es": "Cofre del tesoro con una boca llena de dientes"
+      }
     },
     {
-      "id": "leather-wallet",
-      "name": { "en": "Slim Leather Wallet", "es": "Billetera de piel delgada" },
-      "description": {
-        "en": "Full-grain leather wallet with RFID-blocking pockets for six cards.",
-        "es": "Billetera de piel de grano completo con bolsillos RFID para seis tarjetas."
+      "id": "modular-dungeon-set",
+      "name": {
+        "en": "Modular Dungeon Tile Set (48 tiles)",
+        "es": "Set de losetas de mazmorra modulares (48 piezas)"
       },
-      "categoryId": "accessories",
-      "price": 38.0,
-      "rating": 5.0,
-      "ratingCount": 18,
-      "inStock": true,
-      "featured": false,
-      "image": "leather-wallet.svg",
-      "imageAlt": { "en": "Brown leather bifold wallet", "es": "Billetera de piel marrón plegable" }
-    },
-    {
-      "id": "laptop-sleeve",
-      "name": { "en": "14-inch Laptop Sleeve", "es": "Funda para portátil de 14 pulgadas" },
       "description": {
-        "en": "Water-resistant felt sleeve with a padded interior and front pocket.",
-        "es": "Funda de fieltro resistente al agua con interior acolchado y bolsillo delantero."
+        "en": "Interlocking 1-inch-grid floors, walls and doorways with magnetic joins. Build a new crawl every session.",
+        "es": "Suelos, muros y puertas con cuadrícula de una pulgada y uniones magnéticas. Construye una mazmorra nueva en cada sesión."
       },
-      "categoryId": "accessories",
-      "price": 24.9,
-      "rating": 4.2,
-      "ratingCount": 150,
-      "inStock": true,
-      "featured": false,
-      "image": "laptop-sleeve.svg",
-      "imageAlt": { "en": "Gray felt laptop sleeve", "es": "Funda de fieltro gris para portátil" }
-    },
-    {
-      "id": "usb-c-hub",
-      "name": { "en": "7-in-1 USB-C Hub", "es": "Hub USB-C de 7 en 1" },
-      "description": {
-        "en": "HDMI, SD card reader and three USB ports in one slim adapter.",
-        "es": "HDMI, lector de tarjetas SD y tres puertos USB en un adaptador compacto."
-      },
-      "categoryId": "accessories",
-      "price": 54.9,
-      "rating": 4.5,
-      "ratingCount": 412,
+      "categoryId": "terrain",
+      "price": 59.0,
+      "rating": 4.8,
+      "ratingCount": 389,
       "inStock": true,
       "featured": true,
-      "image": "usb-c-hub.svg",
-      "imageAlt": { "en": "Slim gray USB-C hub", "es": "Hub USB-C delgado y gris" }
+      "image": "modular-dungeon-set.svg",
+      "imageAlt": {
+        "en": "Grid of stone dungeon floor tiles",
+        "es": "Cuadrícula de losetas de suelo de mazmorra"
+      }
     },
     {
-      "id": "phone-stand",
-      "name": { "en": "Adjustable Phone Stand", "es": "Soporte ajustable para teléfono" },
-      "description": {
-        "en": "Aluminum stand with three viewing angles, great for video calls.",
-        "es": "Soporte de aluminio con tres ángulos de visión, ideal para videollamadas."
+      "id": "wizard-tower",
+      "name": {
+        "en": "Wizard's Tower Scenery",
+        "es": "Escenografía de torre de mago"
       },
-      "categoryId": "accessories",
-      "price": 12.5,
-      "rating": 3.0,
-      "ratingCount": 19,
+      "description": {
+        "en": "A three-storey tower with removable floors, a spiral stair and a crooked pointed roof.",
+        "es": "Torre de tres plantas con suelos extraíbles, escalera de caracol y un tejado puntiagudo y torcido."
+      },
+      "categoryId": "terrain",
+      "price": 74.5,
+      "rating": 4.6,
+      "ratingCount": 143,
+      "inStock": true,
+      "featured": true,
+      "image": "wizard-tower.svg",
+      "imageAlt": {
+        "en": "Tall wizard tower with a pointed roof and star",
+        "es": "Alta torre de mago con tejado puntiagudo y una estrella"
+      }
+    },
+    {
+      "id": "ruined-bridge",
+      "name": {
+        "en": "Ruined Stone Bridge",
+        "es": "Puente de piedra en ruinas"
+      },
+      "description": {
+        "en": "A crumbling arch bridge with a broken span: great for chase scenes and troll ambushes.",
+        "es": "Un puente de arco desmoronado con un tramo roto: ideal para persecuciones y emboscadas de trolls."
+      },
+      "categoryId": "terrain",
+      "price": 32.0,
+      "rating": 4.3,
+      "ratingCount": 97,
       "inStock": true,
       "featured": false,
-      "image": "phone-stand.svg",
-      "imageAlt": { "en": "Silver aluminum phone stand holding a phone", "es": "Soporte plateado de aluminio sujetando un teléfono" }
+      "image": "ruined-bridge.svg",
+      "imageAlt": {
+        "en": "Stone arch bridge with a missing middle",
+        "es": "Puente de arco de piedra con el centro derruido"
+      }
+    },
+    {
+      "id": "gloomwood-trees",
+      "name": {
+        "en": "Gloomwood Tree Pack (6 trees)",
+        "es": "Pack de árboles del Bosque Sombrío (6 árboles)"
+      },
+      "description": {
+        "en": "Six gnarled pines in three heights, with detachable bases for dense, spooky forests.",
+        "es": "Seis pinos retorcidos en tres alturas, con peanas desmontables para bosques densos y siniestros."
+      },
+      "categoryId": "terrain",
+      "price": 21.9,
+      "rating": 4.2,
+      "ratingCount": 164,
+      "inStock": true,
+      "featured": false,
+      "image": "gloomwood-trees.svg",
+      "imageAlt": {
+        "en": "Three dark pine trees",
+        "es": "Tres pinos oscuros"
+      }
+    },
+    {
+      "id": "rusty-flagon-tavern",
+      "name": {
+        "en": "The Rusty Flagon Tavern",
+        "es": "La Taberna del Jarro Oxidado"
+      },
+      "description": {
+        "en": "The classic starting point for every adventure: a two-storey inn with a lift-off roof and a hanging sign.",
+        "es": "El punto de partida clásico de toda aventura: una posada de dos plantas con tejado desmontable y cartel colgante."
+      },
+      "categoryId": "terrain",
+      "price": 119.0,
+      "rating": 4.9,
+      "ratingCount": 88,
+      "inStock": false,
+      "featured": false,
+      "image": "rusty-flagon-tavern.svg",
+      "imageAlt": {
+        "en": "Timber tavern with a hanging sign",
+        "es": "Taberna de madera con un cartel colgante"
+      }
+    },
+    {
+      "id": "dragonscale-dice-set",
+      "name": {
+        "en": "Dragonscale Polyhedral Dice Set",
+        "es": "Set de dados poliédricos Escama de Dragón"
+      },
+      "description": {
+        "en": "Seven resin-printed dice with scale-textured faces and gold-filled numbers. Fair, readable and loud on the table.",
+        "es": "Siete dados impresos en resina con caras de escamas y números rellenos de dorado. Justos, legibles y sonoros sobre la mesa."
+      },
+      "categoryId": "dice",
+      "price": 22.0,
+      "rating": 4.6,
+      "ratingCount": 640,
+      "inStock": true,
+      "featured": true,
+      "image": "dragonscale-dice-set.svg",
+      "imageAlt": {
+        "en": "Set of polyhedral dice with a twenty-sided die",
+        "es": "Set de dados poliédricos con un d20"
+      }
+    },
+    {
+      "id": "crit-d20",
+      "name": {
+        "en": "Oversized Crit D20",
+        "es": "D20 gigante de críticos"
+      },
+      "description": {
+        "en": "A 50 mm d20 for dramatic rolls. Natural 20s feel better when the whole table can see them.",
+        "es": "Un d20 de 50 mm para tiradas dramáticas. Los 20 naturales se disfrutan más cuando toda la mesa los ve."
+      },
+      "categoryId": "dice",
+      "price": 12.0,
+      "rating": 4.4,
+      "ratingCount": 233,
+      "inStock": true,
+      "featured": false,
+      "image": "crit-d20.svg",
+      "imageAlt": {
+        "en": "Large twenty-sided die showing 20",
+        "es": "Gran dado de veinte caras mostrando un 20"
+      }
+    },
+    {
+      "id": "initiative-tokens",
+      "name": {
+        "en": "Initiative Tracker Tokens",
+        "es": "Fichas de iniciativa"
+      },
+      "description": {
+        "en": "Numbered stand-up tokens (1–12) that slot into a tracker rail so everyone knows whose turn it is.",
+        "es": "Fichas numeradas (1–12) que encajan en un raíl para que todos sepan de quién es el turno."
+      },
+      "categoryId": "dice",
+      "price": 14.5,
+      "rating": 4.5,
+      "ratingCount": 190,
+      "inStock": true,
+      "featured": false,
+      "image": "initiative-tokens.svg",
+      "imageAlt": {
+        "en": "Row of numbered initiative tokens",
+        "es": "Fila de fichas de iniciativa numeradas"
+      }
+    },
+    {
+      "id": "condition-rings",
+      "name": {
+        "en": "Condition Rings (set of 12)",
+        "es": "Anillos de estados (set de 12)"
+      },
+      "description": {
+        "en": "Colour-coded rings that slip over a base to mark poisoned, prone, stunned and eight other conditions.",
+        "es": "Anillos de colores que se colocan sobre la peana para marcar envenenado, derribado, aturdido y otros ocho estados."
+      },
+      "categoryId": "dice",
+      "price": 11.9,
+      "rating": 4.3,
+      "ratingCount": 305,
+      "inStock": true,
+      "featured": false,
+      "image": "condition-rings.svg",
+      "imageAlt": {
+        "en": "Stack of coloured condition rings",
+        "es": "Pila de anillos de colores para estados"
+      }
+    },
+    {
+      "id": "dice-vault",
+      "name": {
+        "en": "Dice Vault Box",
+        "es": "Caja bóveda para dados"
+      },
+      "description": {
+        "en": "A lockable box with a magnetic lid and foam-lined slots for four full dice sets. Dragons not included.",
+        "es": "Caja con cierre magnético y huecos acolchados para cuatro sets de dados. Dragones no incluidos."
+      },
+      "categoryId": "dice",
+      "price": 28.0,
+      "rating": 4.7,
+      "ratingCount": 120,
+      "inStock": false,
+      "featured": false,
+      "image": "dice-vault.svg",
+      "imageAlt": {
+        "en": "Small locked vault box with a keyhole",
+        "es": "Pequeña caja bóveda con cerradura"
+      }
+    },
+    {
+      "id": "modular-dm-screen",
+      "name": {
+        "en": "Modular DM Screen",
+        "es": "Pantalla de DM modular"
+      },
+      "description": {
+        "en": "Four hinged panels with slide-in inserts for your favourite tables. Tall enough to hide the next ambush.",
+        "es": "Cuatro paneles con bisagras e inserciones deslizantes para tus tablas favoritas. Lo bastante alta para ocultar la próxima emboscada."
+      },
+      "categoryId": "gear",
+      "price": 54.9,
+      "rating": 4.6,
+      "ratingCount": 211,
+      "inStock": true,
+      "featured": false,
+      "image": "modular-dm-screen.svg",
+      "imageAlt": {
+        "en": "Folding game master screen with three panels",
+        "es": "Pantalla plegable de máster con tres paneles"
+      }
+    },
+    {
+      "id": "dice-tower",
+      "name": {
+        "en": "Castle Dice Tower & Tray",
+        "es": "Torre de dados y bandeja Castillo"
+      },
+      "description": {
+        "en": "A crenellated tower with internal baffles and a felt-lined tray that keeps dice off your maps.",
+        "es": "Torre almenada con deflectores internos y bandeja forrada de fieltro que mantiene los dados fuera de tus mapas."
+      },
+      "categoryId": "gear",
+      "price": 39.0,
+      "rating": 4.7,
+      "ratingCount": 305,
+      "inStock": true,
+      "featured": false,
+      "image": "dice-tower.svg",
+      "imageAlt": {
+        "en": "Castle dice tower with a tray at the base",
+        "es": "Torre de dados con forma de castillo y bandeja"
+      }
+    },
+    {
+      "id": "rulebook-lectern",
+      "name": {
+        "en": "Rulebook Lectern Stand",
+        "es": "Atril para libros de reglas"
+      },
+      "description": {
+        "en": "An angled lectern that holds hefty rulebooks open, with a page clip and a built-in pencil groove.",
+        "es": "Atril inclinado que mantiene abiertos los pesados libros de reglas, con pinza para páginas y ranura para lápiz."
+      },
+      "categoryId": "gear",
+      "price": 26.0,
+      "rating": 4.2,
+      "ratingCount": 77,
+      "inStock": true,
+      "featured": false,
+      "image": "rulebook-lectern.svg",
+      "imageAlt": {
+        "en": "Open book resting on a slanted stand",
+        "es": "Libro abierto sobre un soporte inclinado"
+      }
+    },
+    {
+      "id": "spell-card-organizer",
+      "name": {
+        "en": "Spell Card Organizer",
+        "es": "Organizador de cartas de conjuros"
+      },
+      "description": {
+        "en": "Tabbed dividers and a sloped holder for spell cards, sorted by level so casters can find their fireball fast.",
+        "es": "Separadores con pestañas y soporte inclinado para cartas de conjuros, ordenados por nivel para encontrar la bola de fuego rápido."
+      },
+      "categoryId": "gear",
+      "price": 16.5,
+      "rating": 3.9,
+      "ratingCount": 58,
+      "inStock": true,
+      "featured": false,
+      "image": "spell-card-organizer.svg",
+      "imageAlt": {
+        "en": "Fan of spell cards with a star",
+        "es": "Abanico de cartas de conjuros con una estrella"
+      }
+    },
+    {
+      "id": "paint-starter-set",
+      "name": {
+        "en": "Miniature Paint Starter Set (12 pots)",
+        "es": "Set de pintura inicial para miniaturas (12 botes)"
+      },
+      "description": {
+        "en": "Twelve acrylic paints, a primer and a wash, picked to take your first army from grey plastic to table-ready.",
+        "es": "Doce pinturas acrílicas, una imprimación y un lavado, elegidos para llevar tu primer ejército del gris al listo para jugar."
+      },
+      "categoryId": "painting",
+      "price": 29.9,
+      "rating": 4.8,
+      "ratingCount": 450,
+      "inStock": true,
+      "featured": true,
+      "image": "paint-starter-set.svg",
+      "imageAlt": {
+        "en": "Row of paint pots in different colours",
+        "es": "Hilera de botes de pintura de varios colores"
+      }
+    },
+    {
+      "id": "detail-brush-set",
+      "name": {
+        "en": "Detail Brush Set (5 brushes)",
+        "es": "Set de pinceles de detalle (5 pinceles)"
+      },
+      "description": {
+        "en": "Sable-blend brushes from size 00 to 2 for eyes, edge highlights and dry-brushing, in a travel tube.",
+        "es": "Pinceles de mezcla de marta de la talla 00 a la 2 para ojos, luces de borde y pincel seco, en un tubo de viaje."
+      },
+      "categoryId": "painting",
+      "price": 15.0,
+      "rating": 4.5,
+      "ratingCount": 189,
+      "inStock": true,
+      "featured": false,
+      "image": "detail-brush-set.svg",
+      "imageAlt": {
+        "en": "Three fine paintbrushes",
+        "es": "Tres pinceles finos"
+      }
+    },
+    {
+      "id": "painted-hero-commission",
+      "name": {
+        "en": "Commission: Painted Hero",
+        "es": "Encargo: héroe pintado"
+      },
+      "description": {
+        "en": "Send us your character sheet and we will print and hand-paint one hero, from skin tones to a glossy cloak.",
+        "es": "Envíanos tu hoja de personaje e imprimiremos y pintaremos a mano un héroe, desde los tonos de piel hasta una capa brillante."
+      },
+      "categoryId": "painting",
+      "price": 45.0,
+      "rating": 4.9,
+      "ratingCount": 76,
+      "inStock": true,
+      "featured": false,
+      "image": "painted-hero-commission.svg",
+      "imageAlt": {
+        "en": "Painted hero miniature next to a paintbrush",
+        "es": "Miniatura de héroe pintada junto a un pincel"
+      }
+    },
+    {
+      "id": "painted-party-commission",
+      "name": {
+        "en": "Commission: Fully Painted Party (4 heroes)",
+        "es": "Encargo: grupo completo pintado (4 héroes)"
+      },
+      "description": {
+        "en": "Four custom heroes, printed and painted to match your party, with matching bases and a presentation box.",
+        "es": "Cuatro héroes personalizados, impresos y pintados a juego con tu grupo, con peanas a juego y caja de presentación."
+      },
+      "categoryId": "painting",
+      "price": 399.0,
+      "rating": 5.0,
+      "ratingCount": 24,
+      "inStock": true,
+      "featured": true,
+      "image": "painted-party-commission.svg",
+      "imageAlt": {
+        "en": "Four colourfully painted hero miniatures",
+        "es": "Cuatro miniaturas de héroes pintadas con colores vivos"
+      }
+    },
+    {
+      "id": "custom-character-sculpt",
+      "name": {
+        "en": "Custom Character Sculpt (3D-modelled to order)",
+        "es": "Escultura de personaje a medida (modelada en 3D)"
+      },
+      "description": {
+        "en": "We model your character from scratch in 3D, send you a preview to approve, then print the final STL in resin.",
+        "es": "Modelamos tu personaje desde cero en 3D, te enviamos una vista previa para aprobar y luego imprimimos el STL final en resina."
+      },
+      "categoryId": "painting",
+      "price": 79.0,
+      "rating": 4.9,
+      "ratingCount": 41,
+      "inStock": true,
+      "featured": false,
+      "image": "custom-character-sculpt.svg",
+      "imageAlt": {
+        "en": "Wireframe mesh of a 3D-modelled character",
+        "es": "Malla alámbrica de un personaje modelado en 3D"
+      }
     }
   ]
 }

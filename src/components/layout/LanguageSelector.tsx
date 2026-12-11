@@ -2,6 +2,7 @@ import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { Locale } from '@/data/types';
 import { SUPPORTED_LOCALES } from '@/i18n/config';
+import { Icon } from '@/components/ui/Icon';
 import { useLocale } from '@/i18n/useLocale';
 import styles from './LanguageSelector.module.css';
 
@@ -13,7 +14,8 @@ export function LanguageSelector() {
   return (
     <div className={styles.wrapper}>
       <label htmlFor={selectId} className={styles.label}>
-        {t('languageSelector.label')}
+        <Icon name="globe" className={styles.icon} />
+        <span className={styles.visuallyHidden}>{t('languageSelector.label')}</span>
       </label>
       <select
         id={selectId}

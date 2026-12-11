@@ -3,7 +3,6 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import '@/i18n';
 import i18n from '@/i18n';
-import { DONATION_URL } from '@/config/site';
 import { Providers } from '@/app/providers';
 import { App } from '@/app/App';
 
@@ -30,7 +29,7 @@ function renderApp() {
 }
 
 function catalog() {
-  return screen.getByRole('region', { name: /catalog|catálogo/i });
+  return screen.getByRole('region', { name: /armoury|armería/i });
 }
 
 function resultCount() {
@@ -49,15 +48,15 @@ describe('integration: catalog flow', () => {
     vi.restoreAllMocks();
   });
 
-  it('search → filter → Buy → dialog → donate link attributes (EN)', async () => {
+  it('search → filter shows the matching product with Add to cart and no Buy button (EN)', async () => {
     const user = userEvent.setup();
     renderApp();
 
     // Search (debounced into the committed filter).
-    await user.type(screen.getByRole('searchbox', { name: 'Search products' }), 'Wireless Headphones');
+    await user.type(screen.getByRole('searchbox', { name: 'Search products' }), 'Ember Drake');
     await waitFor(() => expect(resultCount()).toHaveTextContent('1 product'));
     expect(
-      within(catalog()).getByRole('heading', { level: 3, name: 'Wireless Headphones' }),
+      within(catalog()).getByRole('heading', { level: 3, name: 'Ember Drake, Huge Miniature' }),
     ).toBeInTheDocument();
 
     // Clear the search, then filter to wearables from the sidebar.
@@ -66,64 +65,40 @@ describe('integration: catalog flow', () => {
     await waitFor(() =>
       expect(within(catalog()).getByRole('searchbox', { name: 'Search products' })).toHaveValue(''),
     );
-    await user.click(screen.getByRole('checkbox', { name: /Wearables/ }));
+    await user.click(screen.getByRole('checkbox', { name: /Terrain/ }));
     await waitFor(() =>
       expect(
-        within(catalog()).getByRole('heading', { level: 3, name: 'Fitness Smartwatch' }),
+        within(catalog()).getByRole('heading', { level: 3, name: "Wizard's Tower Scenery" }),
       ).toBeInTheDocument(),
     );
-    expect(within(catalog()).queryByRole('heading', { name: 'Wireless Headphones' })).toBeNull();
+    expect(
+      within(catalog()).queryByRole('heading', { name: 'Ember Drake, Huge Miniature' }),
+    ).toBeNull();
 
-    // Buy an in-stock product from the grid.
-    await user.click(within(catalog()).getByRole('button', { name: 'Buy Fitness Smartwatch' }));
-
-    const dialog = screen.getByRole('dialog', { name: 'This is a demo page' });
-    expect(dialog).toHaveAttribute('aria-modal', 'true');
-
-    const donate = within(dialog).getByRole('link', { name: 'Continue to donate' });
-    expect(donate).toHaveAttribute('href', DONATION_URL);
-    expect(donate).toHaveAttribute('target', '_blank');
-    expect(donate.getAttribute('rel')?.split(/\s+/)).toEqual(
-      expect.arrayContaining(['noopener', 'noreferrer']),
-    );
+    // Catalog cards offer Add to cart only; the Buy dialog is opened from the featured carousel.
+    expect(within(catalog()).queryByRole('button', { name: /^Buy / })).toBeNull();
+    expect(
+      within(catalog()).getByRole('button', { name: "Add Wizard's Tower Scenery to cart" }),
+    ).toBeInTheDocument();
   });
 
-  it('keeps the dialog working when the language changes while it is open (EN → ES)', async () => {
-    const user = userEvent.setup();
-    renderApp();
-
-    await user.click(within(catalog()).getByRole('button', { name: 'Buy Fitness Smartwatch' }));
-    expect(screen.getByRole('dialog', { name: 'This is a demo page' })).toBeInTheDocument();
-
-    await user.selectOptions(screen.getByRole('combobox', { name: 'Language' }), 'es');
-
-    const dialog = await screen.findByRole('dialog', {
-      name: 'Esta es una página de demostración',
-    });
-    expect(within(dialog).getByText(/Smartwatch deportivo/)).toBeInTheDocument();
-    const donate = within(dialog).getByRole('link', { name: 'Continuar para donar' });
-    expect(donate).toHaveAttribute('href', DONATION_URL);
-    expect(donate).toHaveAttribute('target', '_blank');
-
-    // Cancel still closes the dialog in Spanish.
-    await user.click(within(dialog).getByRole('button', { name: 'Cancelar' }));
-    expect(screen.queryByRole('dialog')).toBeNull();
-  });
-
-  it('runs the same search and buy flow in Spanish', async () => {
+  it('runs the same search flow in Spanish without a catalog Buy button', async () => {
     const user = userEvent.setup();
     await i18n.changeLanguage('es');
     renderApp();
 
-    await user.type(screen.getByRole('searchbox', { name: 'Buscar productos' }), 'Pulsera de actividad');
+    await user.type(
+      screen.getByRole('searchbox', { name: 'Buscar productos' }),
+      'Horda de esqueletos',
+    );
     await waitFor(() => expect(resultCount()).toHaveTextContent('1 producto'));
 
-    await user.click(screen.getByRole('button', { name: 'Comprar Pulsera de actividad' }));
-    const dialog = screen.getByRole('dialog', { name: 'Esta es una página de demostración' });
-    expect(within(dialog).getByRole('link', { name: 'Continuar para donar' })).toHaveAttribute(
-      'href',
-      DONATION_URL,
-    );
+    expect(within(catalog()).queryByRole('button', { name: /^Comprar / })).toBeNull();
+    expect(
+      within(catalog()).getByRole('button', {
+        name: 'Añadir Horda de esqueletos (pack de 20) al carrito',
+      }),
+    ).toBeInTheDocument();
   });
 
   it('shows the empty state and restores the full catalog from its reset button', async () => {
@@ -147,17 +122,12 @@ describe('integration: catalog flow', () => {
     expect(within(catalog()).getByRole('searchbox', { name: 'Search products' })).toHaveValue('');
   });
 
-  it('out-of-stock products cannot open the buy dialog', async () => {
-    const user = userEvent.setup();
+  it('out-of-stock products show a badge and no buy controls', () => {
     renderApp();
 
-    // Two products are out of stock in the seed data; check every disabled buy control.
-    const soldOutButtons = within(catalog()).getAllByRole('button', { name: 'Out of stock' });
-    expect(soldOutButtons.length).toBeGreaterThan(0);
-    const [soldOut] = soldOutButtons;
-    if (!soldOut) throw new Error('expected at least one out-of-stock button');
-    expect(soldOut).toHaveAttribute('aria-disabled', 'true');
-    await user.click(soldOut);
+    // Two products are out of stock in the seed data; they get a badge but no Buy or Add to cart button.
+    expect(within(catalog()).getAllByText('Out of stock').length).toBeGreaterThan(0);
+    expect(within(catalog()).queryByRole('button', { name: /^Buy / })).toBeNull();
     expect(screen.queryByRole('dialog')).toBeNull();
   });
 });
@@ -180,7 +150,7 @@ describe('integration: mobile drawer filters', () => {
 
     await user.click(within(catalog()).getByRole('button', { name: 'Filters (0)' }));
     const drawer = screen.getByRole('dialog', { name: 'Filters' });
-    await user.click(within(drawer).getByRole('checkbox', { name: /Audio/ }));
+    await user.click(within(drawer).getByRole('checkbox', { name: /Miniatures/ }));
     await user.click(within(drawer).getByRole('button', { name: /Show \d+ products/ }));
 
     await waitFor(() => expect(screen.queryByRole('dialog', { name: 'Filters' })).toBeNull());

@@ -53,11 +53,11 @@ describe('FeaturedCarousel', () => {
 
   it('is a labelled carousel region with the featured heading', () => {
     renderCarousel();
-    const region = screen.getByRole('region', { name: 'Featured products' });
+    const region = screen.getByRole('region', { name: 'Featured from the hoard' });
     expect(region).toHaveAttribute('aria-roledescription', 'carousel');
     expect(region).toHaveAttribute('id', 'featured');
     expect(
-      screen.getByRole('heading', { level: 2, name: 'Featured products' }),
+      screen.getByRole('heading', { level: 2, name: 'Featured from the hoard' }),
     ).toBeInTheDocument();
   });
 
@@ -113,14 +113,13 @@ describe('FeaturedCarousel', () => {
     expect(screen.queryByRole('button', { name: /autoplay/ })).not.toBeInTheDocument();
   });
 
-  it('opens the buy dialog for the visible slide when Buy is clicked', async () => {
-    const user = userEvent.setup();
+  it('shows Add to cart and no Buy button on slides', () => {
     renderCarousel();
     const first = featured[0];
     if (!first) throw new Error('expected at least one featured product');
-    const name = first.name.en;
-    const buy = within(slide(1)).getByRole('button', { name: `Buy ${name}` });
-    await user.click(buy);
-    expect(screen.getByRole('dialog', { name: 'This is a demo page' })).toHaveTextContent(name);
+    expect(
+      within(slide(1)).getByRole('button', { name: `Add ${first.name.en} to cart` }),
+    ).toBeInTheDocument();
+    expect(within(slide(1)).queryByRole('button', { name: /^Buy / })).toBeNull();
   });
 });

@@ -7,35 +7,35 @@
 }
 
 .stars {
-  position: relative;
-  display: inline-block;
+  display: inline-flex;
+  gap: 1px;
   line-height: 0;
 }
 
-.base {
+/* Sized to the text beside them so the row reads as one line. */
+.star {
+  position: relative;
   display: block;
+  width: 14px;
+  height: 14px;
   color: var(--color-border);
 }
 
-/* Overlay clipped to the rating percentage (inline width). */
-.fill {
+.starIcon {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+/* Each star's own filled part, clipped from the left. */
+.starFill {
   position: absolute;
   inset: 0 auto 0 0;
   overflow: hidden;
-  white-space: nowrap;
   color: var(--color-accent);
-}
-
-.starRow {
-  display: inline-flex;
-  gap: 2px;
-}
-
-.star {
-  width: 16px;
-  height: 16px;
 }
 
 .count {
   white-space: nowrap;
+  line-height: 1;
 }

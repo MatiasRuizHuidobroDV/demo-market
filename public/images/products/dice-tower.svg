@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Castle dice tower with a tray at the base</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78350f"/><stop offset="1" stop-color="#44403c"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M-70 -150 H70 V-120 H40 V-150 M-70 -150 V140 H70 V-150"/><path d="M-70 -50 L40 -10 M70 20 L-40 60 M-70 100 L-10 120"/><path d="M-170 140 H170 V170 H-170Z"/></g><g fill="#f5c451" fill-opacity="1" stroke="none"><rect x="-30" y="130" width="60" height="8"/></g></g>
+</svg>

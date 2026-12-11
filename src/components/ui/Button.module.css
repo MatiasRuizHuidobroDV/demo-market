@@ -9,14 +9,21 @@
   border: 1px solid transparent;
   border-radius: var(--radius-md);
   font-size: var(--font-size-md);
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
   cursor: pointer;
   transition:
     background-color var(--duration-fast) var(--ease-standard),
-    border-color var(--duration-fast) var(--ease-standard);
+    border-color var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
+}
+
+/* Gentle press feedback. */
+.button:active:not(:disabled):not([aria-disabled='true']) {
+  transform: scale(0.98);
 }
 
 .button:disabled,

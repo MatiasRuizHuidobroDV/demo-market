@@ -1,5 +1,5 @@
 /*
- * Design tokens — see .specs/05-design.md.
+ * Design tokens (Hoardforge: parchment light / dungeon dark) — see .specs/05-design.md.
  *
  * Breakpoints (mobile-first, min-width). CSS custom properties cannot be used
  * inside @media queries, so the literal values are written out in each rule:
@@ -11,25 +11,31 @@
  */
 
 :root {
-  /* Colour */
+  /* Colour: "parchment" light theme */
   color-scheme: light;
-  --color-bg: #f8fafc;
-  --color-surface: #ffffff;
-  --color-text: #111827;
-  --color-text-muted: #4b5563;
-  --color-border: #d1d5db;
-  --color-primary: #4f46e5;
-  --color-primary-hover: #4338ca;
-  --color-primary-contrast: #ffffff;
-  --color-accent: #b45309;
-  --color-success: #15803d;
-  --color-danger: #b91c1c;
-  --color-warning-bg: #fef3c7;
-  --color-warning-text: #78350f;
-  --color-overlay: rgb(17 24 39 / 0.6);
+  --color-bg: #f1e6cc;
+  --color-surface: #fbf5e4;
+  --color-text: #2a1a10;
+  --color-text-muted: #5b4636;
+  --color-border: #b9a27a;
+  --color-primary: #8a1c2b;
+  --color-primary-hover: #6e1522;
+  --color-primary-contrast: #fff8e8;
+  --color-accent: #7a4e00;
+  --color-success: #2f6b2f;
+  --color-danger: #a3201a;
+  --color-warning-bg: #3b2a18;
+  --color-warning-text: #f3d9a0;
+  --color-overlay: rgb(24 14 8 / 0.65);
+  --color-header-bg: #241a14;
+  --color-header-text: #f6e9c8;
+  --color-gold: #d6a23a;
+  --color-media-bg: #2f2630;
 
   /* Type */
   --font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-family-display:
+    Cinzel, 'Trajan Pro', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
   --font-size-sm: 0.875rem;
   --font-size-md: 1rem;
   --font-size-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem);
@@ -51,19 +57,20 @@
   --space-10: 40px;
 
   /* Radius */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 16px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
   --radius-full: 9999px;
 
   /* Shadow */
-  --shadow-sm: 0 1px 2px rgb(17 24 39 / 0.06);
-  --shadow-md: 0 4px 12px rgb(17 24 39 / 0.08);
-  --shadow-lg: 0 12px 32px rgb(17 24 39 / 0.16);
+  --shadow-sm: 0 1px 2px rgb(42 26 16 / 0.12);
+  --shadow-md: 0 4px 12px rgb(42 26 16 / 0.18);
+  --shadow-lg: 0 12px 32px rgb(42 26 16 / 0.35);
 
   /* Motion */
   --duration-fast: 150ms;
   --duration-base: 250ms;
+  --duration-slow: 400ms;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
 
   /* Layout */
@@ -87,20 +94,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    color-scheme: dark; /* native controls (select, scrollbars) follow the theme */
-    --color-bg: #0f172a;
-    --color-surface: #1e293b;
-    --color-text: #f1f5f9;
-    --color-text-muted: #cbd5e1;
-    --color-border: #475569;
-    --color-primary: #818cf8;
-    --color-primary-hover: #a5b4fc;
-    --color-primary-contrast: #0f172a;
-    --color-accent: #fbbf24;
-    --color-success: #4ade80;
-    --color-danger: #f87171;
-    --color-warning-bg: #451a03;
-    --color-warning-text: #fde68a;
+    color-scheme: dark; /* native controls (select, scrollbars) follow the theme: "dungeon" */
+    --color-bg: #15111b;
+    --color-surface: #231b2c;
+    --color-text: #f3e9d2;
+    --color-text-muted: #cdbfa6;
+    --color-border: #55466a;
+    --color-primary: #e2a93f;
+    --color-primary-hover: #f2c46a;
+    --color-primary-contrast: #1c1208;
+    --color-accent: #e58a5b;
+    --color-success: #7fd48a;
+    --color-danger: #ff8f84;
+    --color-warning-bg: #3b2a18;
+    --color-warning-text: #f3d9a0;
+    --color-header-bg: #0e0b13;
+    --color-media-bg: #2d2438;
     --color-overlay: rgb(0 0 0 / 0.7);
   }
 }

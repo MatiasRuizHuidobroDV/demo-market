@@ -1,18 +1,65 @@
-/* Minimal until T04 tokens land: no raw colours, inherits from the page. */
+/* One bordered control, sized and styled to match the cart button beside it. */
 .wrapper {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-1);
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding-inline: var(--space-3) var(--space-1);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
 }
 
+/* The globe icon is the visible cue; the word "Language" stays for screen readers. */
 .label {
-  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-text-muted);
 }
 
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* The native select keeps its keyboard and screen-reader behaviour; only its box is restyled. */
 .select {
   font: inherit;
-  font-size: 0.875rem;
-  min-height: 2.75rem;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  min-height: 42px;
   max-width: 100%;
-  padding: 0 0.5rem;
+  padding: 0 var(--space-1);
+  color: var(--color-text);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+/* The open list is drawn by the browser; these colours apply where it honours them. */
+.select option {
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.select option:checked,
+.select option:hover {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
 }

@@ -62,7 +62,7 @@ describe('BuyDialog', () => {
     await user.click(screen.getByRole('button', { name: 'Open buy' }));
 
     const dialog = screen.getByRole('dialog', { name: 'This is a demo page' });
-    expect(dialog).toHaveTextContent('You won\'t actually buy "Wireless Headphones".');
+    expect(dialog).toHaveTextContent('You won\'t actually receive "Wireless Headphones"');
     expect(dialog).toHaveTextContent('you can optionally donate');
   });
 
@@ -73,7 +73,7 @@ describe('BuyDialog', () => {
     await user.click(screen.getByRole('button', { name: 'Open buy' }));
 
     const dialog = screen.getByRole('dialog', { name: 'Esta es una página de demostración' });
-    expect(dialog).toHaveTextContent('En realidad no comprarás "Auriculares inalámbricos".');
+    expect(dialog).toHaveTextContent('En realidad no recibirás "Auriculares inalámbricos"');
   });
 
   it('gives the donate link the configured href, new tab and safe rel', async () => {

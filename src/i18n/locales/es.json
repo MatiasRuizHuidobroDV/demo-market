@@ -7,15 +7,17 @@
     "ratingCount_other": "{{formattedCount}} valoraciones"
   },
   "meta": {
-    "title": "Demo Market — Tienda demo",
-    "description": "Demo Market: una pequeña tienda en línea de demostración. En realidad no se vende nada."
+    "title": "Hoardforge — minis, escenografía y dados impresos en 3D para rol de mesa",
+    "description": "Hoardforge: una tienda demo de miniaturas, escenografía y dados modelados, impresos y pintados a mano para juegos de rol de mesa. En realidad no se vende nada."
   },
   "header": {
-    "demoBanner": "Sitio demo — nada de aquí está a la venta."
+    "demoBanner": "Forja demo — no se atiende ningún pedido real."
   },
   "footer": {
-    "demoNotice": "Este es un proyecto demo. Nada de aquí está a la venta.",
-    "copyright": "© {{year}} Demo Market"
+    "demoNotice": "Hoardforge es un proyecto demo: en realidad no se imprime, pinta ni envía ninguna miniatura.",
+    "copyright": "© {{year}} Hoardforge",
+    "builtBy": "Creado por",
+    "paraleloLogoAlt": "Paralelo"
   },
   "languageSelector": {
     "label": "Idioma",
@@ -25,27 +27,45 @@
     }
   },
   "categories": {
-    "audio": "Audio",
-    "wearables": "Wearables",
-    "home": "Hogar",
-    "photo": "Foto",
-    "accessories": "Accesorios"
+    "minis": "Miniaturas",
+    "terrain": "Escenografía",
+    "dice": "Dados y fichas",
+    "gear": "Accesorios de mesa",
+    "painting": "Pintura y encargos"
   },
   "buy": {
     "dialog": {
       "title": "Esta es una página de demostración",
-      "body": "En realidad no comprarás \"{{product}}\". Esta tienda es un proyecto de demostración. Si te gusta, puedes donar de forma opcional.",
+      "body": "En realidad no recibirás \"{{product}}\": esta forja es un proyecto de demostración. Si te gusta, puedes donar de forma opcional.",
       "cancel": "Cancelar",
       "donate": "Continuar para donar"
     }
   },
+  "cart": {
+    "button": "Carrito",
+    "title": "Tu carrito",
+    "empty": "Tu carrito está vacío.",
+    "total": "Total",
+    "remove": "Quitar",
+    "removeProduct": "Quitar {{product}} del carrito",
+    "increase": "Añadir una unidad más de {{product}}",
+    "decrease": "Quitar una unidad de {{product}}",
+    "checkout": {
+      "button": "Finalizar compra",
+      "title": "Finalizar compra",
+      "body": "En esta demo no se cobra ni se imprime nada. La página de donación es independiente de esta tienda y no recibe el total de tu carrito, así que introduce allí la cantidad que quieras donar.",
+      "line": "{{quantity}} × {{name}}",
+      "back": "Volver al carrito",
+      "donate": "Continuar para donar"
+    }
+  },
   "catalog": {
-    "heading": "Catálogo",
+    "heading": "La armería",
     "resultCount_one": "{{count}} producto",
     "resultCount_other": "{{count}} productos",
     "search": {
       "label": "Buscar productos",
-      "placeholder": "Buscar productos…",
+      "placeholder": "Buscar minis, escenografía, dados…",
       "clear": "Borrar"
     },
     "sort": {
@@ -82,17 +102,23 @@
     "card": {
       "buy": "Comprar",
       "buyProduct": "Comprar {{product}}",
-      "outOfStock": "Agotado"
+      "outOfStock": "Agotado",
+      "addToCart": "Añadir al carrito",
+      "addProductToCart": "Añadir {{product}} al carrito",
+      "quantityOf": "Cantidad de {{product}}",
+      "decreaseQuantity": "Reducir la cantidad de {{product}}",
+      "increaseQuantity": "Aumentar la cantidad de {{product}}"
     }
   },
   "home": {
     "hero": {
-      "title": "Compra en la tienda demo",
-      "subtitle": "Explora algunos productos destacados y luego el catálogo completo. En realidad no se vende nada: es un proyecto de muestra.",
-      "cta": "Ver el catálogo"
+      "eyebrow": "Modelado 3D · impreso · pintado a mano",
+      "title": "Forja tu próximo encuentro",
+      "subtitle": "Miniaturas, escenografía de mazmorra y dados para juegos de rol de mesa: modelados, impresos en resina y pintados a mano. Explora el tesoro destacado y luego toda la armería. Esto es una demo, así que en realidad no se vende nada.",
+      "cta": "Ver la armería"
     },
     "featured": {
-      "title": "Productos destacados"
+      "title": "Destacados del tesoro"
     }
   },
   "carousel": {

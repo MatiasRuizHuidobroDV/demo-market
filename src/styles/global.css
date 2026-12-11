@@ -13,6 +13,8 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  /* Scrollbars follow the parchment / dungeon palette. */
+  scrollbar-color: var(--color-border) var(--color-bg);
 }
 
 body {
@@ -23,6 +25,11 @@ body {
   font-size: var(--font-size-md);
   line-height: var(--line-height-body);
   -webkit-font-smoothing: antialiased;
+  /* Faint parchment grain / torchlit vignette. */
+  background-image:
+    radial-gradient(ellipse at 50% -10%, rgb(214 162 58 / 0.14), transparent 60%),
+    repeating-linear-gradient(45deg, rgb(120 90 40 / 0.03) 0 2px, transparent 2px 6px);
+  background-attachment: fixed;
 }
 
 img,
@@ -56,6 +63,8 @@ h1,
 h2,
 h3,
 h4 {
+  font-family: var(--font-family-display);
+  letter-spacing: 0.01em;
   line-height: var(--line-height-heading);
   font-weight: 700;
   text-wrap: balance;
@@ -71,6 +80,16 @@ h2 {
 
 h3 {
   font-size: var(--font-size-lg);
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-text);
 }
 
 a {

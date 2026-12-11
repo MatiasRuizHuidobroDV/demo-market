@@ -11,11 +11,11 @@ describe('DemoBanner', () => {
 
   it('shows the localized demo notice', async () => {
     const { unmount } = render(<DemoBanner />);
-    expect(screen.getByText('Demo site — nothing here is for sale.')).toBeInTheDocument();
+    expect(screen.getByText('Demo forge — no orders are actually fulfilled.')).toBeInTheDocument();
     unmount();
 
     await i18n.changeLanguage('es');
     render(<DemoBanner />);
-    expect(screen.getByText('Sitio demo — nada de aquí está a la venta.')).toBeInTheDocument();
+    expect(screen.getByText('Forja demo — no se atiende ningún pedido real.')).toBeInTheDocument();
   });
 });

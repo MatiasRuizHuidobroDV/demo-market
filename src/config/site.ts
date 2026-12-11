@@ -1,7 +1,7 @@
 // Site-wide constants and helpers. Owned by T01; DONATION_URL is set by T08 / the owner.
 
-/** Display name of the demo store. */
-export const SITE_NAME = 'Demo Market';
+/** Display name of the demo store (a 3D modelling, printing and painting shop for tabletop RPGs). */
+export const SITE_NAME = 'Hoardforge';
 
 /** Optional donation link the "Buy" flow forwards to. */
 export const DONATION_URL = 'https://mpago.la/1tYRWZ8';

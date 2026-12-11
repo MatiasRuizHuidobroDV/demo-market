@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Fan of spell cards with a star</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78350f"/><stop offset="1" stop-color="#44403c"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><rect x="-150" y="-110" width="130" height="190" rx="12" transform="rotate(-18 -85 -15)"/><rect x="-45" y="-130" width="130" height="190" rx="12"/><rect x="60" y="-110" width="130" height="190" rx="12" transform="rotate(18 125 -15)"/><path d="M-110 130 H110" /></g><g fill="#f5c451" fill-opacity="1" stroke="none"><polygon points="20,-70 28,-48 52,-48 33,-34 40,-10 20,-24 0,-10 7,-34 -12,-48 12,-48"/></g></g>
+</svg>

@@ -3,11 +3,55 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-4);
-  padding-block: var(--space-10);
+  margin-block: var(--space-8);
+  padding: var(--space-10) var(--space-6);
+  border: 2px solid var(--color-gold);
+  border-radius: var(--radius-lg);
+  /* Torchlit dungeon wall. */
+  background:
+    radial-gradient(ellipse at 85% 10%, rgb(226 169 63 / 0.35), transparent 55%),
+    linear-gradient(135deg, #2b1e2f, #15111b);
+  color: #f6e9c8;
+  box-shadow:
+    var(--shadow-lg),
+    inset 0 0 0 4px rgb(21 17 27 / 0.9),
+    inset 0 0 0 5px rgb(214 162 58 / 0.5);
+}
+
+.eyebrow {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* Entrance: the heading, subtitle and CTA rise in one after another on page load. */
+.hero > * {
+  animation: fade-up var(--duration-slow) var(--ease-standard) both;
+}
+
+/* eyebrow is child 1 */
+.hero > :nth-child(3) {
+  animation-delay: 80ms;
+}
+
+.hero > :nth-child(4) {
+  animation-delay: 160ms;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
 }
 
 .title {
   margin: 0;
+  color: #fff3d6;
   font-size: var(--font-size-2xl);
   line-height: var(--line-height-heading);
 }
@@ -17,5 +61,5 @@
   max-width: 40rem;
   font-size: var(--font-size-lg);
   line-height: var(--line-height-body);
-  color: var(--color-text-muted);
+  color: #e6d7b5;
 }

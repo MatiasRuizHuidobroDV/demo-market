@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Grinning skull on a stack of bones</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c1d12"/><stop offset="1" stop-color="#be123c"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M-110 -10 C-120 -140 120 -140 110 -10 C110 20 80 40 70 60 L70 100 L-70 100 L-70 60 C-80 40 -110 20 -110 -10Z"/><path d="M-35 100 V60 M0 100 V60 M35 100 V60"/><path d="M-70 150 L70 190 M70 150 L-70 190"/></g><g fill="#f5c451" fill-opacity="1" stroke="none"><ellipse cx="-42" cy="-10" rx="26" ry="30"/><ellipse cx="42" cy="-10" rx="26" ry="30"/><path d="M0 22 L-14 52 H14Z"/></g></g>
+</svg>

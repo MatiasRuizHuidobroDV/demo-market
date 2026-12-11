@@ -12,7 +12,20 @@ describe('Footer', () => {
   it('renders the demo disclaimer and the current year', () => {
     render(<Footer />);
     expect(screen.getByRole('contentinfo')).toBeInTheDocument();
-    expect(screen.getByText('This is a demo project. Nothing here is for sale.')).toBeInTheDocument();
-    expect(screen.getByText(`© ${new Date().getFullYear()} Demo Market`)).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        'Hoardforge is a demo project: no miniatures are actually printed, painted or shipped.',
+      ),
+    ).toBeInTheDocument();
+    expect(screen.getByText(`© ${new Date().getFullYear()} Hoardforge`)).toBeInTheDocument();
+  });
+
+  it('credits Paralelo with its logo at the bottom of the page', () => {
+    render(<Footer />);
+    expect(screen.getByText('Built by')).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Paralelo' })).toHaveAttribute(
+      'src',
+      expect.stringContaining('images/brand/paralelo-logo.svg'),
+    );
   });
 });

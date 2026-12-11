@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<title>Tall wizard tower with a pointed roof and star</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#3f6212"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="160" fill="#fff" fill-opacity="0.07"/>
+<circle cx="110" cy="540" r="120" fill="#fff" fill-opacity="0.07"/>
+<g transform="translate(400 290)"><g fill="none" stroke="#fff8e8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M-60 140 L-45 -40 H45 L60 140Z"/><path d="M-80 -40 H80 L0 -170Z"/><path d="M-90 140 H90"/><rect x="-15" y="40" width="30" height="100" rx="14"/><path d="M-5 -10 H5"/></g><g fill="#f5c451" fill-opacity="1" stroke="none"><polygon points="0,-120 7,-104 24,-104 10,-93 16,-76 0,-86 -16,-76 -10,-93 -24,-104 -7,-104"/></g></g>
+</svg>

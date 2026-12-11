@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Button } from '@/components/ui/Button';
+import { Icon } from '@/components/ui/Icon';
 import { IconButton } from '@/components/ui/IconButton';
 import { CAROUSEL_INTERVAL_MS } from '@/config/site';
 import { getFeaturedProducts } from '@/data/productRepository';
@@ -103,9 +103,14 @@ export function FeaturedCarousel() {
           {t('home.featured.title')}
         </h2>
         {autoplayEnabled && (
-          <Button variant="ghost" size="sm" onClick={togglePlaying}>
-            {isPlaying ? t('carousel.pause') : t('carousel.play')}
-          </Button>
+          <IconButton
+            variant="ghost"
+            size="sm"
+            aria-label={isPlaying ? t('carousel.pause') : t('carousel.play')}
+            onClick={togglePlaying}
+          >
+            <Icon name={isPlaying ? 'pause' : 'play'} />
+          </IconButton>
         )}
       </div>
 
@@ -133,7 +138,7 @@ export function FeaturedCarousel() {
 
       <div className={styles.controls}>
         <IconButton variant="secondary" aria-label={t('carousel.previous')} onClick={prev}>
-          <span aria-hidden="true">‹</span>
+          <Icon name="chevronLeft" />
         </IconButton>
 
         <div className={styles.dots}>
@@ -152,7 +157,7 @@ export function FeaturedCarousel() {
         </div>
 
         <IconButton variant="secondary" aria-label={t('carousel.next')} onClick={next}>
-          <span aria-hidden="true">›</span>
+          <Icon name="chevronRight" />
         </IconButton>
       </div>
     </section>

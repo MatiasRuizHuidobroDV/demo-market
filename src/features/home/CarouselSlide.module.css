@@ -6,6 +6,7 @@
   flex-direction: column;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-gold);
   border-radius: var(--radius-lg);
   overflow: hidden;
   /* Hidden slides leave the layout's focus order and accessibility tree. The visibility
@@ -19,7 +20,9 @@
 
 .media {
   aspect-ratio: 4 / 3;
-  background: var(--color-bg);
+  background:
+    radial-gradient(circle at 50% 40%, rgb(226 169 63 / 0.18), transparent 70%),
+    var(--color-media-bg);
 }
 
 .image {
@@ -59,8 +62,17 @@
   font-weight: 700;
 }
 
-.buy {
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
   margin-top: var(--space-2);
+}
+
+.soldOut {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-danger);
 }
 
 @media (min-width: 900px) {

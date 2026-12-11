@@ -13,14 +13,21 @@ export interface RatingProps {
   count?: number;
 }
 
-function StarRow() {
+/** One star, filled from the left by `fraction` (0–1), so every partial star is cut the same way. */
+function Star({ fraction }: { fraction: number }) {
+  const icon = (
+    <svg viewBox="0 0 24 24" className={styles.starIcon} focusable="false">
+      <path d={STAR_PATH} fill="currentColor" />
+    </svg>
+  );
   return (
-    <span className={styles.starRow}>
-      {Array.from({ length: STAR_COUNT }, (_, i) => (
-        <svg key={i} viewBox="0 0 24 24" className={styles.star} focusable="false">
-          <path d={STAR_PATH} fill="currentColor" />
-        </svg>
-      ))}
+    <span className={styles.star}>
+      {icon}
+      {fraction > 0 && (
+        <span className={styles.starFill} style={{ width: `${fraction * 100}%` }}>
+          {icon}
+        </span>
+      )}
     </span>
   );
 }
@@ -29,7 +36,6 @@ export function Rating({ value, count }: RatingProps) {
   const { t } = useTranslation();
   const { formatNumber } = useLocale();
   const clamped = Math.min(STAR_COUNT, Math.max(0, value));
-  const fillPercent = (clamped / STAR_COUNT) * 100;
 
   return (
     <span className={styles.rating}>
@@ -38,12 +44,9 @@ export function Rating({ value, count }: RatingProps) {
         aria-label={t('common.ratingLabel', { value: formatNumber(clamped), max: STAR_COUNT })}
         className={styles.stars}
       >
-        <span className={styles.base} aria-hidden="true">
-          <StarRow />
-        </span>
-        <span className={styles.fill} style={{ width: `${fillPercent}%` }} aria-hidden="true">
-          <StarRow />
-        </span>
+        {Array.from({ length: STAR_COUNT }, (_, i) => (
+          <Star key={i} fraction={Math.min(1, Math.max(0, clamped - i))} />
+        ))}
       </span>
       {count !== undefined && (
         <span className={styles.count}>

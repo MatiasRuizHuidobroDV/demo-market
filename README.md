@@ -1,6 +1,6 @@
-# Demo Market
+# Hoardforge
 
-A small demo e-commerce storefront, statically hosted on GitHub Pages. Nothing is actually sold: "Buy" shows a demo warning, then forwards to an optional donation link.
+A demo e-commerce storefront for a 3D modelling, printing and painting shop serving tabletop RPG players: miniatures, modular terrain, dice, table gear and paint commissions. It has a parchment (light) and dungeon (dark) theme in English and Spanish. It is statically hosted on GitHub Pages. Nothing is actually sold: "Buy" shows a demo warning, then forwards to an optional donation link.
 
 Built with Vite, React 18 and TypeScript (strict).
 
