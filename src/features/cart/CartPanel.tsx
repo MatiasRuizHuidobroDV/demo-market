@@ -1,20 +1,48 @@
+import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
-import { Modal } from '@/components/ui/Modal';
 import { DONATION_URL } from '@/config/site';
 import { useLocale } from '@/i18n/useLocale';
 import { useCart } from './useCart';
 import type { CartItem } from './cartState';
-import styles from './CartDialog.module.css';
+import styles from './CartPanel.module.css';
 
-const TITLE_ID = 'cart-dialog-title';
+const TITLE_ID = 'cart-panel-title';
 
-/** The cart and checkout dialog. Checkout's only outbound action is the optional donate link. */
-export function CartDialog() {
+/** id of the header button that opens the panel; focus returns there when the panel closes. */
+export const CART_TRIGGER_ID = 'cart-trigger';
+
+/**
+ * The cart and checkout panel, sliding in from the right. It opens automatically when an item is
+ * added, so shoppers see what changed. It is not modal: the page behind stays scrollable and
+ * usable, and Escape or Close dismisses it.
+ * Checkout's only outbound action is the optional donate link.
+ */
+export function CartPanel() {
   const { t } = useTranslation();
   const { formatPrice, localize } = useLocale();
   const { items, total, isOpen, step, setQuantity, removeItem, closeCart, setStep } = useCart();
+  const panelRef = useRef<HTMLElement>(null);
+
+  // Opening moves focus into the panel so the change is announced to screen readers.
+  useEffect(() => {
+    if (!isOpen) return;
+    panelRef.current?.focus();
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key !== 'Escape') return;
+      closeCart();
+      document.getElementById(CART_TRIGGER_ID)?.focus();
+    }
+    document.addEventListener('keydown', handleKeyDown);
+    return () => document.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, closeCart]);
+
+  function dismiss() {
+    closeCart();
+    document.getElementById(CART_TRIGGER_ID)?.focus();
+  }
 
   // Closing after the donate click, as in BuyDialog: the link must stay connected until the
   // browser follows it.
@@ -22,10 +50,19 @@ export function CartDialog() {
     window.setTimeout(closeCart, 0);
   }
 
+  if (!isOpen) return null;
+
   const title = step === 'cart' ? t('cart.title') : t('cart.checkout.title');
 
   return (
-    <Modal open={isOpen} onClose={closeCart} titleId={TITLE_ID}>
+    <section
+      ref={panelRef}
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby={TITLE_ID}
+      tabIndex={-1}
+      className={styles.panel}
+    >
       <h2 id={TITLE_ID} className={styles.title}>
         {title}
       </h2>
@@ -54,7 +91,7 @@ export function CartDialog() {
           </p>
 
           <div className={styles.actions}>
-            <Button variant="secondary" onClick={closeCart}>
+            <Button variant="secondary" onClick={dismiss}>
               {t('common.close')}
             </Button>
             <Button
@@ -110,7 +147,7 @@ export function CartDialog() {
           </div>
         </>
       )}
-    </Modal>
+    </section>
   );
 }
 

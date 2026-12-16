@@ -3,6 +3,7 @@ import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { SITE_NAME, assetUrl } from '@/config/site';
+import { CART_TRIGGER_ID } from '@/features/cart/CartPanel';
 import { useCart } from '@/features/cart/useCart';
 import { Container } from './Container';
 import { DemoBanner } from './DemoBanner';
@@ -22,7 +23,7 @@ export function Header() {
           {SITE_NAME}
         </a>
         <div className={styles.actions}>
-          <Button variant="secondary" size="sm" onClick={openCart}>
+          <Button id={CART_TRIGGER_ID} variant="secondary" size="sm" onClick={openCart}>
             <Icon name="cart" />
             {t('cart.button')}
             <Badge key={count} className={count > 0 ? styles.badgeBump : undefined}>

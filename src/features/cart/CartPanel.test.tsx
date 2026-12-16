@@ -52,6 +52,10 @@ function cartDialog() {
   return screen.getByRole('dialog');
 }
 
+function cartButton() {
+  return screen.getByRole('button', { name: /^cart/i });
+}
+
 function addToCart(name: string) {
   return userEvent.click(screen.getByRole('button', { name: `Add ${name} to cart` }));
 }
@@ -79,10 +83,10 @@ describe('cart: add, change, remove and checkout', () => {
     await addToCart('Wireless Headphones');
     await addToCart('Desk Lamp');
 
-    const cartButton = screen.getByRole('button', { name: /^cart/i });
-    expect(cartButton).toHaveTextContent('3');
+    expect(cartButton()).toHaveTextContent('3');
 
-    await user.click(cartButton);
+    // Adding opens the panel, so the cart is already showing; the header button keeps it open.
+    await user.click(cartButton());
     const dialog = cartDialog();
     expect(within(dialog).getByRole('heading', { name: 'Your cart' })).toBeInTheDocument();
     // 2 × 89.90 + 1 × 24.50 = 204.30
@@ -119,7 +123,6 @@ describe('cart: add, change, remove and checkout', () => {
     renderStore();
 
     await addToCart('Desk Lamp');
-    await user.click(screen.getByRole('button', { name: /^cart/i }));
     await user.click(within(cartDialog()).getByRole('button', { name: 'Checkout' }));
 
     const dialog = cartDialog();
@@ -135,16 +138,62 @@ describe('cart: add, change, remove and checkout', () => {
     expect(within(cartDialog()).getByRole('heading', { name: 'Your cart' })).toBeInTheDocument();
   });
 
-  it('keeps the cart when the dialog is closed and reopened', async () => {
+  it('keeps the cart when the panel is closed and reopened', async () => {
     const user = userEvent.setup();
     renderStore();
 
     await addToCart('Desk Lamp');
-    await user.click(screen.getByRole('button', { name: /^cart/i }));
     await user.click(within(cartDialog()).getByRole('button', { name: 'Close' }));
     expect(screen.queryByRole('dialog')).toBeNull();
 
-    await user.click(screen.getByRole('button', { name: /^cart/i }));
+    await user.click(cartButton());
     expectTotal(cartDialog(), '$24.50');
+  });
+});
+
+describe('cart panel: opens beside the shopping, not over it', () => {
+  beforeEach(async () => {
+    await i18n.changeLanguage('en');
+  });
+
+  it('opens by itself when an item is added, showing the new line', async () => {
+    renderStore();
+    expect(screen.queryByRole('dialog')).toBeNull();
+
+    await addToCart('Desk Lamp');
+
+    const dialog = cartDialog();
+    expect(within(dialog).getByRole('heading', { name: 'Your cart' })).toBeInTheDocument();
+    expect(within(dialog).getByText('Desk Lamp')).toBeInTheDocument();
+    expectTotal(dialog, '$24.50');
+  });
+
+  it('is not modal and does not lock page scroll, so shopping can continue', async () => {
+    renderStore();
+    await addToCart('Desk Lamp');
+
+    expect(cartDialog()).toHaveAttribute('aria-modal', 'false');
+    expect(document.body.style.overflow).not.toBe('hidden');
+    // The catalog behind the panel is still reachable.
+    expect(screen.getByRole('button', { name: 'Add Wireless Headphones to cart' })).toBeEnabled();
+  });
+
+  it('keeps the panel open when more items are added', async () => {
+    renderStore();
+    await addToCart('Desk Lamp');
+    await addToCart('Wireless Headphones');
+
+    expect(cartDialog()).toBeInTheDocument();
+    expectTotal(cartDialog(), '$114.40');
+  });
+
+  it('closes on Escape and returns focus to the cart button', async () => {
+    const user = userEvent.setup();
+    renderStore();
+    await addToCart('Desk Lamp');
+
+    await user.keyboard('{Escape}');
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(cartButton()).toHaveFocus();
   });
 });

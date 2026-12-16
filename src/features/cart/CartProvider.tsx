@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useState, type ReactNode } from 'react';
 import type { Product } from '@/data/types';
-import { CartDialog } from './CartDialog';
+import { CartPanel } from './CartPanel';
 import { CartContext, type CartContextValue, type CartStep } from './CartContext';
 import {
   addItem as addCartItem,
@@ -15,14 +15,17 @@ export interface CartProviderProps {
   children: ReactNode;
 }
 
-/** Holds the cart contents and the cart dialog state, and mounts the single CartDialog. */
+/** Holds the cart contents and the cart panel state, and mounts the single CartPanel. */
 export function CartProvider({ children }: CartProviderProps) {
   const [items, setItems] = useState<CartItem[]>([]);
   const [isOpen, setIsOpen] = useState(false);
   const [step, setStep] = useState<CartStep>('cart');
 
+  // Adding always opens the cart on the cart step, so the shopper sees the change right away.
   const addItem = useCallback((product: Product) => {
     setItems((current) => addCartItem(current, product));
+    setStep('cart');
+    setIsOpen(true);
   }, []);
 
   const setQuantity = useCallback((productId: string, quantity: number) => {
@@ -60,7 +63,7 @@ export function CartProvider({ children }: CartProviderProps) {
   return (
     <CartContext.Provider value={value}>
       {children}
-      <CartDialog />
+      <CartPanel />
     </CartContext.Provider>
   );
 }

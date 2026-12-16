@@ -1,3 +1,41 @@
+/* Fixed to the right edge, full height, above the sticky header. Full width on phones. */
+.panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  flex-direction: column;
+  width: min(26rem, 100vw);
+  padding: var(--space-6);
+  overflow-y: auto;
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-lg);
+  animation: slide-in var(--duration-base) var(--ease-standard);
+}
+
+/* Focused programmatically when it opens; the focus ring would just be noise. */
+.panel:focus {
+  outline: none;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel {
+    animation: none;
+  }
+}
+
 .title {
   margin: 0 0 var(--space-4);
   font-size: var(--font-size-xl);
@@ -96,5 +134,6 @@
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: var(--space-3);
-  margin-top: var(--space-5);
+  margin-top: auto;
+  padding-top: var(--space-5);
 }
